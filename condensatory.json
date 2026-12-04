@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "condensatory",
-  "updated": "2026-12-04T06:45:49+10:00",
+  "updated": "2026-12-04T11:18:49+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -10,7 +10,7 @@
       "desc": "Группа: Н90- F- U и т.п.",
       "image": "/img/34669753_1920_q70.jpg",
       "unit": "кг",
-      "price": 86147.32
+      "price": 89193.93
     },
     {
       "id": "kondensatory-km-zelenye-gruppy-v-m1500-razmer-melkij-srednij-krupnyj",
@@ -18,7 +18,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34669756_1920_q70.jpg",
       "unit": "кг",
-      "price": 103735.31
+      "price": 106321.42
     },
     {
       "id": "kondensatory-km-zelenye-gruppy-n30-razmer-melkij-srednij-krupnyjkm-zelenye-n30",
@@ -26,7 +26,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34669761_1920_q70.jpg",
       "unit": "кг",
-      "price": 124421.44
+      "price": 126531.32
     },
     {
       "id": "kondensatory-km-zelenye-gruppy-n30-68n-68nm-68n-razmer-krupnyj",
@@ -34,7 +34,7 @@
       "desc": "Размер: крупный",
       "image": "/img/34840789_1920_q70.jpg",
       "unit": "кг",
-      "price": 124421.44
+      "price": 126531.32
     },
     {
       "id": "kondensatory-km-zelenye-gruppy-d-razmer-melkij-srednij-krupnyj",
@@ -42,7 +42,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34669792_1920_q70.jpg",
       "unit": "кг",
-      "price": 116232.21
+      "price": 119642.94
     },
     {
       "id": "kondensatory-km-zelenye-gruppy-3-3v-4-4v-6-5v-6-6v-22n-razmer-krupnyj-melkij",
@@ -50,7 +50,7 @@
       "desc": "Размер: крупный, мелкий",
       "image": "/img/34669838_1920_q70.jpg",
       "unit": "кг",
-      "price": 116232.21
+      "price": 119642.94
     },
     {
       "id": "kondensatory-km-ryzhie-obshhaya-gruppa-gruppa-n90-f-u-i-t-p",
@@ -58,7 +58,7 @@
       "desc": "Группа: Н90- F- U и т.п.",
       "image": "/img/34669924_1920_q70.jpg",
       "unit": "кг",
-      "price": 74185.53
+      "price": 79152.42
     },
     {
       "id": "kondensatory-km-ryzhie-gruppy-v-m1500-razmer-melkij-srednij-krupnyj",
@@ -66,7 +66,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34674371_1920_q70.jpg",
       "unit": "кг",
-      "price": 77174.84
+      "price": 80009.42
     },
     {
       "id": "kondensatory-km-ryzhie-gruppy-h30-d-e-razmer-melkij-srednij-krupnyj",
@@ -74,7 +74,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34674419_1920_q70.jpg",
       "unit": "кг",
-      "price": 91632.82
+      "price": 94352.45
     },
     {
       "id": "kondensatory-km-oranzhevye-gruppa-3v-4v-5v-6v-22n-razmer-melkij-srednij-krupnyj",
@@ -82,7 +82,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34674608_1920_q70.jpg",
       "unit": "кг",
-      "price": 91632.82
+      "price": 94352.45
     },
     {
       "id": "kondensatory-km-ryzhie-gruppy-n50-razmer-melkij-srednij-krupnyj",
@@ -90,7 +90,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34674643_1920_q70.jpg",
       "unit": "кг",
-      "price": 109423.29
+      "price": 112395.55
     },
     {
       "id": "kondensatory-km-ryzhie-gruppy-n50-m15-razmer-srednij-krupnyj",
@@ -98,7 +98,7 @@
       "desc": "Размер: средний, крупный",
       "image": "/img/34674651_1920_q70.jpg",
       "unit": "кг",
-      "price": 109423.29
+      "price": 112395.55
     },
     {
       "id": "kondensatory-km-ryzhie-gruppy-n90-m68-1m0-razmer-krupnyj",
@@ -106,7 +106,7 @@
       "desc": "Размер: крупный",
       "image": "/img/34674684_1920_q70.jpg",
       "unit": "кг",
-      "price": 106619.1
+      "price": 109439.51
     },
     {
       "id": "kondensatory-km-ryzhie-gruppy-n90-2m2-s-markirovkoj-goda-proizvodstva",
@@ -114,7 +114,7 @@
       "desc": "С маркировкой года производства",
       "image": "/img/34674697_1920_q70.jpg",
       "unit": "кг",
-      "price": 133296.91
+      "price": 136198.04
     },
     {
       "id": "kondensatory-km-beskorpusnye-n30-nemagnitnye-do-90-goda-posle-90-goda-posle-osmotra",
@@ -129,7 +129,7 @@
       "desc": "до 90 года, -после 90 года – после осмотра- Немагнитные",
       "image": "/img/40064787_1920_q70.jpg",
       "unit": "кг",
-      "price": 86147.32
+      "price": 89193.93
     },
     {
       "id": "liniya-zaderzhki-mlz-lyuboj-nominal",
@@ -145,7 +145,7 @@
       "desc": "Страна: Болгария",
       "image": "/img/34674794_1920_q70.jpg",
       "unit": "кг",
-      "price": 54004.44
+      "price": 53970.88
     },
     {
       "id": "kondensatory-keramicheskie-k10-7-razmer-melkij-srednij-krupnyj-czvet-krasnyj",
@@ -153,7 +153,7 @@
       "desc": "Размер: мелкий, средний, крупный Цвет: красный",
       "image": "/img/34674855_1920_q70.jpg",
       "unit": "кг",
-      "price": 237.73
+      "price": 237.63
     },
     {
       "id": "kondensatory-k10-17-k10-23-k10-43-k10-47-k10-48-plastmassovyj-korpus",
@@ -161,7 +161,7 @@
       "desc": "Пластмассовый корпус",
       "image": "/img/34674876_1920_q70.jpg",
       "unit": "кг",
-      "price": 26102.62
+      "price": 26075.35
     },
     {
       "id": "kondensatory-k10-17-k10-23-k10-43-keramicheskijkorpus",
@@ -169,7 +169,7 @@
       "desc": "Керамический корпус",
       "image": "/img/34674937_1920_q70.jpg",
       "unit": "кг",
-      "price": 20620.45
+      "price": 20600.89
     },
     {
       "id": "kondensatory-k10-23-gruppy-n30-d-razmer-srednij",
@@ -177,7 +177,7 @@
       "desc": "Размер: средний",
       "image": "/img/34674964_1920_q70.jpg",
       "unit": "кг",
-      "price": 58844.54
+      "price": 58811.21
     },
     {
       "id": "kondensatory-k10-26-razmer-srednij-krupnyj",
@@ -272,7 +272,7 @@
       "desc": "Размер: мелкий, средний",
       "image": "/img/45663821_1920_q70.jpg",
       "unit": "кг",
-      "price": 26964.57
+      "price": 26931.65
     },
     {
       "id": "kondensatornye-sborki-b18-lyubye",
@@ -280,14 +280,14 @@
       "desc": "Любые",
       "image": "/img/34675552_1920_q70.jpg",
       "unit": "кг",
-      "price": 1863.34
+      "price": 1835.56
     },
     {
       "id": "kondensatornye-sborki-b18-11-s-lyuboj-bukvoj-b18-2",
       "name": "Конденсаторные сборки Б18-11 (с любой буквой), Б18-2",
       "image": "/img/34675552_1920_q70.jpg",
       "unit": "кг",
-      "price": 21863.34
+      "price": 21835.56
     },
     {
       "id": "kondensatory-k52-1-razmer-melkij-srednij-krupnyj",
@@ -295,7 +295,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34675578_1920_q70.jpg",
       "unit": "кг",
-      "price": 36947.04
+      "price": 37546.42
     },
     {
       "id": "kondensatory-tesla-analog-k52-1-lyuboj-razmer",
@@ -311,7 +311,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34675585_1920_q70.jpg",
       "unit": "кг",
-      "price": 122383.57
+      "price": 122248.88
     },
     {
       "id": "kondensatory-k52-2-razmer-melkij",
@@ -319,7 +319,7 @@
       "desc": "Размер: мелкий",
       "image": "/img/34675596_1920_q70.jpg",
       "unit": "шт",
-      "price": 37.43
+      "price": 38.4
     },
     {
       "id": "kondensatory-k52-2s-razmer-melkij-chernaya-kryshka",
@@ -327,7 +327,7 @@
       "desc": "Размер: мелкий Чёрная крышка",
       "image": "/img/34675725_1920_q70.jpg",
       "unit": "шт",
-      "price": 160.95
+      "price": 160.83
     },
     {
       "id": "kondensatory-k52-2-k52-5-razmer-krupnyj",
@@ -335,7 +335,7 @@
       "desc": "Размер: крупный",
       "image": "/img/34675736_1920_q70.jpg",
       "unit": "шт",
-      "price": 187.12
+      "price": 192.02
     },
     {
       "id": "kondensatory-k52-2-razmer-krupnyj-chernaya-kryshka",
@@ -343,7 +343,7 @@
       "desc": "Размер: крупный Чёрная крышка",
       "image": "/img/34675888_1920_q70.jpg",
       "unit": "шт",
-      "price": 70.42
+      "price": 72.93
     },
     {
       "id": "kondensatory-k52-2-razmer-krupnyj-czvet-salatovyj",
@@ -351,7 +351,7 @@
       "desc": "Размер: крупный Цвет: салатовый",
       "image": "/img/34675904_1920_q70.jpg",
       "unit": "шт",
-      "price": 32.86
+      "price": 32.83
     },
     {
       "id": "kondensatory-k52-2s-k52-5c-razmer-krupnyj-chrnaya-kryshka",
@@ -359,7 +359,7 @@
       "desc": "Размер: крупный Чёрная крышка",
       "image": "/img/34675830_1920_q70.jpg",
       "unit": "шт",
-      "price": 704.0
+      "price": 703.55
     },
     {
       "id": "kondensatory-k52-7-razmer-krupnyj",
@@ -367,7 +367,7 @@
       "desc": "Размер: крупный",
       "image": "/img/34675914_1920_q70.jpg",
       "unit": "шт",
-      "price": 536.31
+      "price": 536.08
     },
     {
       "id": "kondensatory-k52-9-k52-11-k52-17-k52-18-razmer-melkij-srednij-krupnyj",
@@ -375,7 +375,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34675927_1920_q70.jpg",
       "unit": "кг",
-      "price": 6323.95
+      "price": 6320.57
     },
     {
       "id": "kondensatory-et-etn-razmer-melkij-srednij-krupnyj",
@@ -383,7 +383,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34675936_1920_q70.jpg",
       "unit": "кг",
-      "price": 2339.98
+      "price": 2337.87
     },
     {
       "id": "kondensatory-eto-razmer-melkij",
@@ -391,7 +391,7 @@
       "desc": "Размер: мелкий",
       "image": "/img/34675945_1920_q70.jpg",
       "unit": "шт",
-      "price": 40.33
+      "price": 41.47
     },
     {
       "id": "kondensatory-eto-razmer-krupnyj",
@@ -399,7 +399,7 @@
       "desc": "Размер: крупный",
       "image": "/img/34675964_1920_q70.jpg",
       "unit": "шт",
-      "price": 206.89
+      "price": 212.18
     },
     {
       "id": "kondensatory-k53-1-k53-7-k53-18-razmer-krupnyj",
@@ -407,7 +407,7 @@
       "desc": "Размер: крупный",
       "image": "/img/34675986_1920_q70.jpg",
       "unit": "кг",
-      "price": 1482.77
+      "price": 1481.43
     },
     {
       "id": "kondensatory-k53-1-k53-7-k53-18-razmer-melkij",
@@ -415,7 +415,7 @@
       "desc": "Размер: мелкий",
       "image": "/img/34676029_1920_q70.jpg",
       "unit": "кг",
-      "price": 876.49
+      "price": 875.7
     },
     {
       "id": "kondenastory-keramicheskie-k15-5-i-podobnye-razmer-melkij-srednij-krupnyj",
@@ -423,7 +423,7 @@
       "desc": "Размер: мелкий, средний, крупный",
       "image": "/img/34676145_1920_q70.jpg",
       "unit": "кг",
-      "price": 237.73
+      "price": 237.63
     }
   ]
 }
