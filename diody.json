@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "diody",
-  "updated": "2026-12-05T11:32:27+10:00",
+  "updated": "2026-12-05T12:41:50+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -9,8 +9,8 @@
       "name": "2А510Б и подобные",
       "image": "/img/47361003_1920_q70.jpg",
       "unit": "шт",
-      "new": 36.36,
-      "used": 30.51
+      "new": 35.27,
+      "used": 29.42
     },
     {
       "id": "2v104-kd104-zheltye-nogi",
@@ -18,8 +18,8 @@
       "desc": "Желтые ноги",
       "image": "/img/47361101_1920_q70.jpg",
       "unit": "шт",
-      "new": 12.95,
-      "used": 9.84
+      "new": 11.82,
+      "used": 8.71
     },
     {
       "id": "al304v-zheltye-vyvody",
@@ -27,8 +27,8 @@
       "desc": "Желтые выводы",
       "image": "/img/47361115_1920_q70.webp",
       "unit": "шт",
-      "new": 36.28,
-      "used": 28.56
+      "new": 35.42,
+      "used": 27.7
     },
     {
       "id": "al307-i-podobnye-zheltye-vnutri",
@@ -36,8 +36,8 @@
       "desc": "Желтые внутри",
       "image": "/img/47361123_1920_q70.jpg",
       "unit": "кг",
-      "new": 7778.71,
-      "used": 5456.39
+      "new": 7777.7,
+      "used": 5455.38
     },
     {
       "id": "als-krupnye-14-nog",
@@ -45,8 +45,8 @@
       "desc": "14 ног",
       "image": "/img/47361133_1920_q70.jpg",
       "unit": "шт",
-      "new": 69.15,
-      "used": 81.46
+      "new": 67.97,
+      "used": 80.28
     },
     {
       "id": "als-melkie-8-10-nog",
@@ -54,16 +54,16 @@
       "desc": "8, 10 ног",
       "image": "/img/34681452_1920_q70.jpg",
       "unit": "шт",
-      "new": 36.41,
-      "used": 30.17
+      "new": 35.55,
+      "used": 29.31
     },
     {
       "id": "als314-av-i-podobnye",
       "name": "АЛС314 (а,в) и подобные",
       "image": "/img/47361145_1920_q70.webp",
       "unit": "шт",
-      "new": 36.66,
-      "used": 28.92
+      "new": 35.55,
+      "used": 27.81
     },
     {
       "id": "als340a-i-podobnye-14-zheltyh-nog",
@@ -71,8 +71,8 @@
       "desc": "14 желтых ног",
       "image": "/img/47361147_1920_q70.jpg",
       "unit": "шт",
-      "new": 70.07,
-      "used": 55.77
+      "new": 69.15,
+      "used": 54.85
     },
     {
       "id": "als350-i-podobnye-14-zheltyh-nog",
@@ -80,16 +80,16 @@
       "desc": "14 желтых ног",
       "image": "/img/47361151_1920_q70.jpg",
       "unit": "шт",
-      "new": 60.49,
-      "used": 48.07
+      "new": 59.55,
+      "used": 47.13
     },
     {
       "id": "gi401a-i-podobnye",
       "name": "ГИ401А и подобные",
       "image": "/img/47361157_1920_q70.jpg",
       "unit": "шт",
-      "new": 36.68,
-      "used": 28.9
+      "new": 35.76,
+      "used": 27.98
     },
     {
       "id": "diod-d229-massa-35-g",
@@ -97,8 +97,8 @@
       "desc": "Масса: 3,5г.",
       "image": "/img/47361165_1920_q70.webp",
       "unit": "кг",
-      "new": 1162.92,
-      "used": 1162.92
+      "new": 1162.0,
+      "used": 1162.0
     },
     {
       "id": "diody-2a602-ka602-massa-25-g",
@@ -106,8 +106,8 @@
       "desc": "Масса: 2,5г.",
       "image": "/img/47361175_1920_q70.jpg",
       "unit": "шт",
-      "new": 116.08,
-      "used": 51.05
+      "new": 115.03,
+      "used": 50.0
     },
     {
       "id": "diody-2d212-kd212-2d213-kd213-i-t-p-massa-4-g",
@@ -115,8 +115,8 @@
       "desc": "Масса: 4г.",
       "image": "/img/47361177_1920_q70.jpg",
       "unit": "кг",
-      "new": 1163.07,
-      "used": 1163.07
+      "new": 1162.0,
+      "used": 1162.0
     },
     {
       "id": "diody-2d504-i-podobnye-zheltaya-noga",
@@ -124,8 +124,8 @@
       "desc": "Желтая нога",
       "image": "/img/34682023_1920_q70.jpg",
       "unit": "шт",
-      "new": 15.85,
-      "used": 10.66
+      "new": 14.81,
+      "used": 9.62
     },
     {
       "id": "diody-d206-d207-d208-d209-d210-kd202a-i-t-p-massa-52-g",
@@ -133,16 +133,16 @@
       "desc": "Масса: 5,2г.",
       "image": "/img/47361205_1920_q70.webp",
       "unit": "кг",
-      "new": 1162.96,
-      "used": 1162.96
+      "new": 1162.0,
+      "used": 1162.0
     },
     {
       "id": "zl102-i-podobnye",
       "name": "ЗЛ102 и подобные",
       "image": "/img/47361209_1920_q70.jpg",
       "unit": "шт",
-      "new": 24.58,
-      "used": 19.21
+      "new": 23.4,
+      "used": 18.03
     },
     {
       "id": "indikatory-sovetskie-10-nog-zheltogo-czveta",
@@ -150,16 +150,16 @@
       "desc": "10 ног желтого цвета",
       "image": "/img/47361247_1920_q70.webp",
       "unit": "шт",
-      "new": 36.91,
-      "used": 29.13
+      "new": 35.76,
+      "used": 27.98
     },
     {
       "id": "kd906",
       "name": "КД906",
       "image": "/img/34682030_1920_q70.jpg",
       "unit": "шт",
-      "new": 17.42,
-      "used": 9.91
+      "new": 16.3,
+      "used": 8.79
     },
     {
       "id": "kd908-kd917-i-podobnye-0-podlozhka",
@@ -167,8 +167,8 @@
       "desc": "0 подложка",
       "image": "/img/47361271_1920_q70.jpg",
       "unit": "шт",
-      "new": 60.34,
-      "used": 47.95
+      "new": 59.38,
+      "used": 46.99
     },
     {
       "id": "kd908-kd917-i-podobnye-1-podlozhka",
@@ -176,8 +176,8 @@
       "desc": "1 подложка",
       "image": "/img/47361275_1920_q70.jpg",
       "unit": "шт",
-      "new": 82.4,
-      "used": 65.75
+      "new": 81.21,
+      "used": 64.56
     },
     {
       "id": "kd917a-2-podlozhki",
@@ -185,8 +185,8 @@
       "desc": "2 подложки",
       "image": "/img/47361281_1920_q70.jpg",
       "unit": "шт",
-      "new": 132.28,
-      "used": 105.9
+      "new": 131.11,
+      "used": 104.73
     },
     {
       "id": "kds523-8-nog-i-podobnye",
@@ -194,8 +194,8 @@
       "desc": "8 ног",
       "image": "/img/47361293_1920_q70.webp",
       "unit": "шт",
-      "new": 26.53,
-      "used": 20.78
+      "new": 25.34,
+      "used": 19.59
     },
     {
       "id": "kds628a-i-podobnye-krasnyj-korpus",
@@ -203,16 +203,16 @@
       "desc": "Красный корпус",
       "image": "/img/47361307_1920_q70.jpg",
       "unit": "шт",
-      "new": 57.29,
-      "used": 45.48
+      "new": 56.41,
+      "used": 44.6
     },
     {
       "id": "klcz402b-i-podobnye",
       "name": "КЛЦ402Б и подобные",
       "image": "/img/47361321_1920_q70.jpg",
       "unit": "шт",
-      "new": 70.46,
-      "used": 56.09
+      "new": 69.53,
+      "used": 55.16
     },
     {
       "id": "krupnye-fotodiody",
@@ -226,16 +226,16 @@
       "desc": "Желтые контакты внутри",
       "image": "/img/47361357_1920_q70.jpg",
       "unit": "кг",
-      "new": 7778.75,
-      "used": 5456.43
+      "new": 7777.7,
+      "used": 5455.38
     },
     {
       "id": "svetodiody-s-zheltymi-vyvodami",
       "name": "Светодиоды с желтыми выводами",
       "image": "/img/47361363_1920_q70.jpg",
       "unit": "кг",
-      "new": 7778.64,
-      "used": 5456.32
+      "new": 7777.7,
+      "used": 5455.38
     }
   ]
 }
