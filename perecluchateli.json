@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "perecluchateli",
-  "updated": "2026-12-05T12:41:50+10:00",
+  "updated": "2026-12-06T09:15:06+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -9,7 +9,7 @@
       "name": "ПГ2-5-12-П1Н",
       "image": "/img/34721126_1920_q70.jpg",
       "unit": "шт",
-      "price": 1015.7
+      "price": 1016.87
     },
     {
       "id": "pg2-pg7-do-1990-goda",
@@ -17,7 +17,7 @@
       "desc": "до 1990 года",
       "image": "/img/34721134_1920_q70.jpg",
       "unit": "шт",
-      "price": 913.94
+      "price": 914.97
     },
     {
       "id": "pg2-pg7-s-1990-do-dekabrya1991-g-plastmassovyj-korpus",
@@ -25,14 +25,14 @@
       "desc": "с 1990 до декабря 1991 г. пластмассовый корпус",
       "image": "/img/42308207_1920_q70.jpg",
       "unit": "шт",
-      "price": 745.88
+      "price": 747.02
     },
     {
       "id": "p2g3",
       "name": "П2Г3",
       "image": "/img/34721170_1920_q70.jpg",
       "unit": "шт",
-      "price": 27.58
+      "price": 28.45
     },
     {
       "id": "pr-2-2-do-1990-goda",
@@ -40,7 +40,7 @@
       "desc": "до 1990 года",
       "image": "/img/34721174_1920_q70.jpg",
       "unit": "шт",
-      "price": 8261.34
+      "price": 8262.16
     },
     {
       "id": "pr-2-5-do-1990-goda",
@@ -48,7 +48,7 @@
       "desc": "до 1990 года",
       "image": "/img/34721175_1920_q70.jpg",
       "unit": "шт",
-      "price": 9047.31
+      "price": 9048.14
     },
     {
       "id": "pr-2-10-do-1990-goda",
@@ -56,7 +56,7 @@
       "desc": "до 1990 года",
       "image": "/img/34721176_1920_q70.jpg",
       "unit": "шт",
-      "price": 6961.13
+      "price": 6962.18
     },
     {
       "id": "p1t3-1vt-do-1990-goda",
@@ -64,21 +64,21 @@
       "desc": "до 1990 года",
       "image": "/img/34721177_1920_q70.jpg",
       "unit": "шт",
-      "price": 1015.11
+      "price": 1016.03
     },
     {
       "id": "p1t4-vt",
       "name": "П1Т4 ВТ",
       "image": "/img/34721178_1920_q70.jpg",
       "unit": "шт",
-      "price": 907.16
+      "price": 908.13
     },
     {
       "id": "pk1s-1v",
       "name": "ПК1С-1В",
       "image": "/img/34721181_1920_q70.jpg",
       "unit": "шт",
-      "price": 907.44
+      "price": 908.54
     },
     {
       "id": "pk11-9-zhltye-vyvody",
@@ -86,21 +86,21 @@
       "desc": "жёлтые выводы",
       "image": "/img/34721185_1920_q70.jpg",
       "unit": "шт",
-      "price": 152.59
+      "price": 153.68
     },
     {
       "id": "pk23-2v",
       "name": "ПК23-2В",
       "image": "/img/34721187_1920.png",
       "unit": "шт",
-      "price": 326.85
+      "price": 327.83
     },
     {
       "id": "pkn-150-1",
       "name": "ПКН-150-1",
       "image": "/img/34721188_1920_q70.jpg",
       "unit": "шт",
-      "price": 6.77
+      "price": 7.75
     },
     {
       "id": "pkn-zheltye-kontakty",
@@ -108,7 +108,7 @@
       "desc": "желтые контакты",
       "image": "/img/13701412_1920_q70.jpg",
       "unit": "шт",
-      "price": 212.2
+      "price": 213.06
     },
     {
       "id": "tv-1-2-tolko-so-shemoj",
@@ -116,7 +116,7 @@
       "desc": "только со схемой",
       "image": "/img/34721191_1920_q70.jpg",
       "unit": "шт",
-      "price": 266.59
+      "price": 267.53
     },
     {
       "id": "p2knt-zhltaya-knopka",
@@ -124,7 +124,7 @@
       "desc": "жёлтая кнопка",
       "image": "/img/34721192_1920_q70.jpg",
       "unit": "шт",
-      "price": 462.37
+      "price": 463.27
     },
     {
       "id": "p2knt-zhltaya-knopka-s-1983-po-1989-g",
@@ -132,21 +132,21 @@
       "desc": "жёлтая кнопка с 1983 по 1989 г.",
       "image": "/img/34721192_1920_q70.jpg",
       "unit": "шт",
-      "price": 375.59
+      "price": 376.4
     },
     {
       "id": "pt3-40v",
       "name": "ПТ3-40В",
       "image": "/img/34721193_1920_q70.jpg",
       "unit": "шт",
-      "price": 53.1
+      "price": 53.95
     },
     {
       "id": "p3p1ta-2-3v",
       "name": "П3П1ТА-2 3В",
       "image": "/img/34721194_1920_q70.jpg",
       "unit": "шт",
-      "price": 7.94
+      "price": 8.83
     },
     {
       "id": "shiv-25s-kontaktami-pli10",
@@ -154,7 +154,7 @@
       "desc": "с контактами Пли10",
       "image": "/img/34721212_1920_q70.jpg",
       "unit": "шт",
-      "price": 1334.68
+      "price": 1335.68
     },
     {
       "id": "shiv-50s-kontaktami-pli10",
@@ -162,14 +162,14 @@
       "desc": "с контактами Пли10",
       "image": "/img/34721214_1920_q70.jpg",
       "unit": "шт",
-      "price": 2092.92
+      "price": 2093.8
     },
     {
       "id": "ksp",
       "name": "КСП",
       "image": "/img/34721215_1920_q70.jpg",
       "unit": "шт",
-      "price": 4317.39
+      "price": 4318.35
     },
     {
       "id": "kontakty-ot-pereklyuchatelej-500-proba",
@@ -183,7 +183,7 @@
       "name": "Переключатель B322",
       "image": "/img/34721228_1920_q70.jpg",
       "unit": "шт",
-      "price": 339.51
+      "price": 340.69
     },
     {
       "id": "pereklyuchatel-p1m10-1v",
@@ -196,28 +196,28 @@
       "name": "Переключатель П1М9-1В",
       "image": "/img/34721233_1920_q70.jpg",
       "unit": "шт",
-      "price": 559.33
+      "price": 560.17
     },
     {
       "id": "pereklyuchatel-pd27-1",
       "name": "Переключатель ПД27-1",
       "image": "/img/34721234_1920_q70.jpg",
       "unit": "шт",
-      "price": 142.78
+      "price": 143.76
     },
     {
       "id": "pereklyuchatel-pk1e-1v",
       "name": "Переключатель ПК1Э-1В",
       "image": "/img/34721235_1920_q70.jpg",
       "unit": "шт",
-      "price": 326.27
+      "price": 327.25
     },
     {
       "id": "pereklyuchatel-pk2s-1v",
       "name": "Переключатель ПК2С-1В",
       "image": "/img/34721241_1920_q70.jpg",
       "unit": "шт",
-      "price": 385.91
+      "price": 387.07
     },
     {
       "id": "pereklyuchatel-pkn103-19",
@@ -230,56 +230,56 @@
       "name": "Переключатели ПКн105; ПКн107",
       "image": "/img/34721246_1920_q70.jpg",
       "unit": "шт",
-      "price": 142.78
+      "price": 143.66
     },
     {
       "id": "pereklyuchateli-pkn113-pkn115-i-pkn117",
       "name": "Переключатели ПКн113; ПКн115 и ПКн117",
       "image": "/img/34721262_1920_q70.jpg",
       "unit": "шт",
-      "price": 319.25
+      "price": 320.32
     },
     {
       "id": "pereklyuchatel-pkn19-2v-3v",
       "name": "Переключатель ПКн19-2В, 3В",
       "image": "/img/34721264_1920_q70.jpg",
       "unit": "шт",
-      "price": 1595.18
+      "price": 1596.11
     },
     {
       "id": "pereklyuchatel-ppk3-20p40n",
       "name": "Переключатель ППК3-20П40Н",
       "image": "/img/34721267_1920_q70.jpg",
       "unit": "шт",
-      "price": 1491.98
+      "price": 1492.87
     },
     {
       "id": "pereklyuchatel-ppk6-24p20n",
       "name": "Переключатель ППК6-24П20Н",
       "image": "/img/34721270_1920_q70.jpg",
       "unit": "шт",
-      "price": 746.49
+      "price": 747.63
     },
     {
       "id": "pereklyuchatel-ppk6-12p10n",
       "name": "Переключатель ППК6-12П10Н",
       "image": "/img/34721274_1920_q70.jpg",
       "unit": "шт",
-      "price": 18.89
+      "price": 19.77
     },
     {
       "id": "pereklyuchatel-pt33-11",
       "name": "Переключатель ПТ33-11",
       "image": "/img/34721275_1920_q70.jpg",
       "unit": "шт",
-      "price": 66.1
+      "price": 67.08
     },
     {
       "id": "pereklyuchatel-pt33-21",
       "name": "Переключатель ПТ33-21",
       "image": "/img/34721276_1920_q70.jpg",
       "unit": "шт",
-      "price": 55.98
+      "price": 57.01
     },
     {
       "id": "pereklyuchatel-pt41-1v-2v",
@@ -293,7 +293,7 @@
       "desc": "3 контакта",
       "image": "/img/34721280_1920_q70.jpg",
       "unit": "шт",
-      "price": 226.69
+      "price": 227.51
     },
     {
       "id": "pereklyuchatel-pt57-78-1v-6-kontaktov",
@@ -301,7 +301,7 @@
       "desc": "6 контактов",
       "image": "/img/34721281_1920_q70.jpg",
       "unit": "шт",
-      "price": 455.27
+      "price": 456.38
     },
     {
       "id": "pereklyuchatel-pt57-9-1v-9-kontaktov",
@@ -309,7 +309,7 @@
       "desc": "9 контактов",
       "image": "/img/34721282_1920_q70.jpg",
       "unit": "шт",
-      "price": 683.83
+      "price": 684.79
     },
     {
       "id": "pt19-1v-treh-kontaktnyj-do-89-goda",
@@ -317,7 +317,7 @@
       "desc": "трех контактный до 89 года",
       "image": "/img/39517681_1920_q70.jpg",
       "unit": "шт",
-      "price": 967.23
+      "price": 968.19
     },
     {
       "id": "pt23-1v-treh-kontaktnyj-do-89-goda",
@@ -325,7 +325,7 @@
       "desc": "трех контактный до 89 года",
       "image": "/img/39517689_1920_q70.jpg",
       "unit": "шт",
-      "price": 1905.75
+      "price": 1906.78
     },
     {
       "id": "pt9-1v",
@@ -333,7 +333,7 @@
       "desc": "до 1990 года",
       "image": "/img/43324965_1920.png",
       "unit": "шт",
-      "price": 2563.76
+      "price": 2564.57
     },
     {
       "id": "pereklyuchatel-pt8-12-12-zheltye-kontakty",
@@ -341,14 +341,14 @@
       "desc": "Желтые контакты",
       "image": "/img/34721284_1920_q70.jpg",
       "unit": "шт",
-      "price": 142.78
+      "price": 143.7
     },
     {
       "id": "pereklyuchatel-pkn105-3v-4v",
       "name": "Переключатель ПКн105-3В, 4В",
       "image": "/img/34721246_1920_q70.jpg",
       "unit": "шт",
-      "price": 142.78
+      "price": 143.78
     }
   ]
 }

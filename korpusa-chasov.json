@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "korpusa-chasov",
-  "updated": "2026-12-05T12:41:50+10:00",
+  "updated": "2026-12-06T09:15:06+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -10,7 +10,7 @@
       "desc": "c механизмом",
       "image": "/img/34740316_1920_q70.jpg",
       "unit": "шт",
-      "price": 441.73
+      "price": 442.88
     },
     {
       "id": "korpusa-chasov-i-braslety-so-znakom-au-bez-mehanizma",
@@ -18,7 +18,7 @@
       "desc": "без механизма",
       "image": "/img/34740322_1920_q70.jpg",
       "unit": "шт",
-      "price": 3690.91
+      "price": 3691.94
     },
     {
       "id": "korpusa-chasov-so-znakom-au-bez-mehanizma",
@@ -26,7 +26,7 @@
       "desc": "без механизма",
       "image": "/img/44102307_1920_q70.jpg",
       "unit": "шт",
-      "price": 4172.06
+      "price": 4173.09
     }
   ]
 }
