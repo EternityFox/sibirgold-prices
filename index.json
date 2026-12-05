@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T09:38:32+10:00",
+  "updated": "2026-12-05T11:20:20+10:00",
   "categories": [
     {
       "category": "akkumulyatornye-batarei",
@@ -35,7 +35,7 @@
     {
       "category": "diody",
       "file": "diody.json",
-      "updated": "2026-12-05T09:38:32+10:00",
+      "updated": "2026-12-05T11:20:20+10:00",
       "count": 27
     },
     {
