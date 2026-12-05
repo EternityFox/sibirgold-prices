@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "tantal",
-  "updated": "2026-12-05T09:38:32+10:00",
+  "updated": "2026-12-05T11:32:27+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -10,15 +10,15 @@
       "desc": "ЭТО Внутренняя шайба с диском",
       "image": "/img/34740809_1920_q70.jpg",
       "unit": "кг",
-      "price": 10300.9
+      "price": 11301.77
     },
     {
       "id": "kondensator-k52-9-korpus",
       "name": "Конденсатор К52-9",
       "desc": "Корпус",
       "image": "/img/34740812_1920_q70.jpg",
-      "unit": "кг",
-      "price": 3100.0
+      "unit": "шт",
+      "price": 574.25
     },
     {
       "id": "kondensator-k52-9-vnutrennij-czilindr",
@@ -26,7 +26,7 @@
       "desc": "Внутренний цилиндр",
       "image": "/img/34740813_1920_q70.jpg",
       "unit": "кг",
-      "price": 7850.0
+      "price": 8851.1
     },
     {
       "id": "kondensator-k52-1-vnutrennij-czilindr",
@@ -34,7 +34,7 @@
       "desc": "Внутренний цилиндр",
       "image": "/img/34740814_1920_q70.jpg",
       "unit": "кг",
-      "price": 7880.0
+      "price": 8880.95
     },
     {
       "id": "kondensator-k53-1-vnutrennij-czilindr",
@@ -42,7 +42,7 @@
       "desc": "Внутренний цилиндр",
       "image": "/img/44116337_1920_q70.jpg",
       "unit": "кг",
-      "price": 6390.0
+      "price": 7391.0
     }
   ]
 }
