@@ -7,165 +7,140 @@
     {
       "id": "telefon-sensornyy-planshet-v-sbore-bez-akb",
       "name": "Телефон сенсорный, планшет в сборе (без АКБ)",
-      "unit": "кг",
-      "price": 198.03
+      "price": null
     },
     {
       "id": "provoda-mednye-s-plat",
-      "name": "Провода медные с плат",
-      "unit": "кг",
-      "price": 97.82
+      "name": "Провода медные с плат",     
+      "price": null
     },
     {
       "id": "mednye-katushki-s-plat",
       "name": "Медные катушки с плат",
-      "unit": "кг",
-      "price": 67.82
+      "price": null
     },
     {
       "id": "plata-ot-noutbuka-bez-zheltogo-chipa",
       "name": "Плата от ноутбука без желтого чипа",
-      "unit": "кг",
-      "price": 698.04
+      "price": null
     },
     {
       "id": "materinskaya-plata-bez-chipa-s-zolotym-ugolkom",
       "name": "Материнская плата (без чипа с золотым уголком)",
-      "unit": "кг",
-      "price": 472.92
+      "price": null
     },
     {
       "id": "platy-pribornye-sssr-zapolnyaemost-ne-menee-40",
       "name": "Платы приборные, СССР ( заполняемость не менее 40%)",
-      "unit": "кг",
-      "price": 473.16
+      "price": null
     },
     {
       "id": "platy-blokov-pitaniya-monitornye",
       "name": "Платы блоков питания, мониторные",
-      "unit": "кг",
-      "price": 243.0
+      "price": null
     },
     {
       "id": "materinskie-platy-do-pentium-4",
       "name": "Материнские платы",
       "desc": "до Pentium 4",
       "image": "/img/34721403_1920_q70.jpg",
-      "unit": "кг",
-      "price": 1068.07
+      "price": null
     },
     {
       "id": "materinskie-platy-pentium-4-i-novee",
       "name": "Материнские платы",
       "desc": "Pentium 4 и новее",
       "image": "/img/34721404_1920_q70.jpg",
-      "unit": "кг",
-      "price": 697.83
+      "price": null
     },
     {
       "id": "materinskie-platy-ot-noutbukov",
       "name": "Материнские платы от ноутбуков",
-      "unit": "кг",
-      "price": 1698.0
+      "price": null
     },
     {
       "id": "importnaya-elektronika-operativnaya-pamyat",
       "name": "Импортная электроника",
       "desc": "Оперативная память",
       "image": "/img/34721406_1920_q70.jpg",
-      "unit": "кг",
-      "price": 5147.84
+      "price": null
     },
     {
       "id": "platy-ot-mobilnogo-knopochnogo-telefona-s-odnoj-sim-kartoj",
       "name": "Платы от мобильного (кнопочного) телефона",
       "desc": "с одной сим-картой",
       "image": "/img/34721409_1920_q70.jpg",
-      "unit": "кг",
-      "price": 3848.13
+      "price": null
     },
     {
       "id": "platy-planshetov-i-sensornyh-telefonov",
       "name": "Платы планшетов и сенсорных телефонов",
-      "unit": "кг",
-      "price": 3698.18
+      "price": null
     },
     {
       "id": "plata-ot-zhestkogo-diska-hdd",
       "name": "Плата от жесткого диска",
       "desc": "HDD",
       "image": "/img/34721400_1920_q70.jpg",
-      "unit": "кг",
-      "price": 3098.17
+      "price": null
     },
     {
       "id": "plata-ot-cd-rom",
       "name": "Плата от CD-ROM",
       "image": "/img/34721401_1920_q70.jpg",
-      "unit": "кг",
-      "price": 1597.86
+      "price": null
     },
     {
       "id": "importnaya-elektronika-videokarta-bez-metallicheskih-chastej-radiatorov-kulera",
       "name": "Импортная электроника видеокарта",
       "desc": "без металлических частей, радиаторов, кулера",
       "image": "/img/34721405_1920_q70.jpg",
-      "unit": "кг",
-      "price": 1697.96
+      "price": null
     },
     {
       "id": "plata-pos-terminala",
       "name": "Плата POS терминала",
-      "unit": "кг",
-      "price": 1448.02
+      "price": null
     },
     {
       "id": "processory-kompyuternye-ot-1000-do",
       "name": "Процессоры компьютерные от 1000 до",
-      "unit": "кг",
-      "price": 11998.16
+      "price": null
     },
     {
       "id": "plata-servernaya",
       "name": "Плата серверная",
-      "unit": "кг",
-      "price": 1497.92
+      "price": null
     },
     {
       "id": "radiolom-srezka-melkaya",
       "name": "Радиолом, срезка мелкая",
-      "unit": "кг",
-      "price": 718.12
+      "price": null
     },
     {
       "id": "radiolom-srezka-krupnaya-rele-razemy-shr-mr",
       "name": "Радиолом, срезка крупная (реле, разьемы ШР, МР)",
-      "unit": "кг",
-      "price": 407.96
+      "price": null
     },
     {
       "id": "pos-terminal-v-sbore",
       "name": "POS терминал в сборе",
-      "unit": "кг",
-      "price": 148.13
+      "price": null
     },
     {
       "id": "knopochnye-telefony-bez-akb",
       "name": "Кнопочные телефоны (без АКБ)",
-      "unit": "кг",
-      "price": 247.88
+      "price": null
     },
     {
       "id": "zhestkie-diski-v-sbore",
       "name": "Жесткие диски (в сборе)",
-      "unit": "кг",
-      "price": 117.87
+      "price": null
     },
     {
       "id": "bloki-pitaniya-v-sbore-s-provodami",
       "name": "Блоки питания (в сборе с проводами)",
-      "unit": "кг",
-      "price": 67.89
+      "price": null
     },
     {
       "id": "plata-ot-sotovoj-gsm-stanczii-zheltaya",
