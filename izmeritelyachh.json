@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "izmeritelyachh",
-  "updated": "2026-12-08T16:55:16+10:00",
+  "updated": "2026-12-09T11:57:50+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -9,7 +9,7 @@
       "name": "X1-42",
       "image": "/img/34816518_1920_q70.jpg",
       "unit": "шт",
-      "price": 5602.09
+      "price": 5601.09
     },
     {
       "id": "x1-43-2-bloka",
@@ -17,7 +17,7 @@
       "desc": "2 блока",
       "image": "/img/34816518_1920_q70.jpg",
       "unit": "шт",
-      "price": 8001.88
+      "price": 8000.88
     },
     {
       "id": "x1-46-2-bloka",
@@ -25,21 +25,21 @@
       "desc": "2 блока",
       "image": "/img/34816518_1920_q70.jpg",
       "unit": "шт",
-      "price": 8002.16
+      "price": 8001.16
     },
     {
       "id": "x1-47",
       "name": "X1-47",
       "image": "/img/34816519_1920_q70.jpg",
       "unit": "шт",
-      "price": 6002.11
+      "price": 6001.11
     },
     {
       "id": "x1-48",
       "name": "X1-48",
       "image": "/img/34816519_1920_q70.jpg",
       "unit": "шт",
-      "price": 8002.11
+      "price": 8001.11
     },
     {
       "id": "x1-49-bez-preobrazovatelya",
@@ -47,7 +47,7 @@
       "desc": "без преобразователя",
       "image": "/img/34816521_1920_q70.jpg",
       "unit": "шт",
-      "price": 8002.14
+      "price": 8001.14
     },
     {
       "id": "x1-49-s-preobrazovatelem",
@@ -55,7 +55,7 @@
       "desc": "с преобразователем",
       "image": "/img/34816521_1920_q70.jpg",
       "unit": "шт",
-      "price": 4802.1
+      "price": 4801.1
     },
     {
       "id": "x1-53-2-bloka",
@@ -63,7 +63,7 @@
       "desc": "2 блока",
       "image": "/img/19347843_1920_q70.jpg",
       "unit": "шт",
-      "price": 24001.83
+      "price": 24000.83
     },
     {
       "id": "x1-54-2-bloka",
@@ -71,7 +71,7 @@
       "desc": "2 блока",
       "image": "/img/34816522_1920.png",
       "unit": "шт",
-      "price": 18402.14
+      "price": 18401.14
     },
     {
       "id": "x1-55-2-bloka",
@@ -79,14 +79,14 @@
       "desc": "2 блока",
       "image": "/img/34816525_1920_q70.jpg",
       "unit": "шт",
-      "price": 14401.96
+      "price": 14400.96
     },
     {
       "id": "x1-56",
       "name": "X1-56",
       "image": "/img/34816527_1920_q70.jpg",
       "unit": "шт",
-      "price": 9601.81
+      "price": 9600.81
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "metalli_platynovoi_gruppi",
-  "updated": "2026-12-08T16:55:16+10:00",
+  "updated": "2026-12-09T11:57:50+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -10,7 +10,7 @@
       "desc": "Проволока с потенциометров типа ПТП; ППМЛ",
       "image": "/img/34740368_1920_q70.jpg",
       "unit": "г",
-      "price": 1441.99
+      "price": 1440.85
     },
     {
       "id": "palladij-80-provoloka-s-reohordy",
@@ -18,7 +18,7 @@
       "desc": "Проволока с реохорды",
       "image": "/img/34740369_1920_q70.jpg",
       "unit": "г",
-      "price": 1442.06
+      "price": 1440.92
     },
     {
       "id": "palladij-78-kontakty-s-pereklyuchatelej-ksp",
@@ -26,13 +26,15 @@
       "desc": "Контакты с переключателей КСП",
       "image": "/img/34740376_1920_q70.jpg",
       "unit": "г",
-      "price": 1406.17
+      "price": 1405.13
     },
     {
-      "id": "palladij-60-provoloka-s-sp5-v-alyuminievom-korpuse-soprotivlenie",
-      "name": "Палладий 60% Проволока с СП5 в алюминиевом корпусе Сопротивление:",
-      "unit": "шт",
-      "price": 2477.6
+      "id": "palladij-60-provoloka-s-sp5-v-allyuminevom-korpuse-soprotivlenie",
+      "name": "Палладий 60%",
+      "desc": "Проволока с СП5 в аллюминевом корпусе Сопротивление:",
+      "image": "/img/34740378_1920_q70.jpg",
+      "unit": "г",
+      "price": 1081.17
     },
     {
       "id": "palladij-58-begunok-s-sp3-sp5",
@@ -40,7 +42,7 @@
       "desc": "Бегунок с СП3; СП5",
       "image": "/img/34740384_1920_q70.jpg",
       "unit": "г",
-      "price": 1046.37
+      "price": 1044.94
     },
     {
       "id": "palladij-28-igla-s-sp3-sp5",
@@ -48,7 +50,7 @@
       "desc": "Игла с СП3; СП5",
       "image": "/img/34740385_1920_q70.jpg",
       "unit": "г",
-      "price": 506.38
+      "price": 505.15
     },
     {
       "id": "palladij-28-struna-s-mks",
@@ -56,7 +58,7 @@
       "desc": "Струна с МКС",
       "image": "/img/34740387_1920_q70.jpg",
       "unit": "г",
-      "price": 506.34
+      "price": 505.11
     },
     {
       "id": "palladij-20-kontakty-s-pp3-40",
@@ -64,15 +66,15 @@
       "desc": "Контакты с ПП3-40....",
       "image": "/img/34740389_1920_q70.jpg",
       "unit": "г",
-      "price": 362.81
+      "price": 360.96
     },
     {
       "id": "palladij-20-korpus-s-k52-1m-k52-1bm",
       "name": "Палладий 20%",
       "desc": "Корпус с К52-1М; К52-1БМ",
       "image": "/img/34740391_1920_q70.jpg",
-      "unit": "шт",
-      "price": 801.92
+      "unit": "г",
+      "price": 360.86
     },
     {
       "id": "palladij-20-chashka-s-k52-2s-k52-5s",
@@ -80,7 +82,7 @@
       "desc": "Чашка с К52-2С; К52-5С",
       "image": "/img/19977257_1920_q70.jpg",
       "unit": "г",
-      "price": 362.93
+      "price": 361.08
     },
     {
       "id": "palladij-18-struny-s-mks",
@@ -88,7 +90,7 @@
       "desc": "Струны с МКС",
       "image": "/img/34740396_1920_q70.jpg",
       "unit": "г",
-      "price": 326.9
+      "price": 325.13
     },
     {
       "id": "palladij-16-begunok-na-podlozhke-s-sp5",
@@ -96,7 +98,7 @@
       "desc": "Бегунок на подложке с СП5",
       "image": "/img/34740398_1920_q70.jpg",
       "unit": "г",
-      "price": 290.73
+      "price": 288.93
     },
     {
       "id": "palladij-7-kontakty-na-podlozhke-s-telefonnyh-blokov-mks",
@@ -104,7 +106,7 @@
       "desc": "Контакты на подложке с телефонных блоков МКС",
       "image": "/img/34740399_1920_q70.jpg",
       "unit": "г",
-      "price": 127.92
+      "price": 126.82
     },
     {
       "id": "platina-99-provoloka-kopirovat",
@@ -112,7 +114,7 @@
       "desc": "Проволока",
       "image": "/img/34740410_1920_q70.jpg",
       "unit": "г",
-      "price": 2501.01
+      "price": 2470.02
     },
     {
       "id": "platina-99-provoloka-s-termopary-him-posuda-i-t-p",
@@ -120,7 +122,7 @@
       "desc": "Проволока с термопары; хим.посуда и т.п.",
       "image": "/img/34740407_1920_q70.jpg",
       "unit": "г",
-      "price": 2501.04
+      "price": 2470.05
     },
     {
       "id": "platina-90-provoloka",
@@ -128,7 +130,7 @@
       "desc": "Проволока",
       "image": "/img/34740410_1920_q70.jpg",
       "unit": "г",
-      "price": 2319.84
+      "price": 2245.14
     },
     {
       "id": "platina-90-kontakty-s-rele",
@@ -136,7 +138,7 @@
       "desc": "Контакты с реле",
       "image": "/img/20166772_1920_q70.jpg",
       "unit": "г",
-      "price": 2319.88
+      "price": 2245.18
     },
     {
       "id": "ligatura-pereklyuchatelya-shiv-25-50-czvet-stalnoj",
@@ -144,7 +146,7 @@
       "desc": "Цвет: стальной",
       "image": "/img/34740414_1920_q70.jpg",
       "unit": "г",
-      "price": 22.81
+      "price": 17.27
     },
     {
       "id": "ligatura-razema-rppg2-48-czvet-stalnoj-dlinnye-nogi",
@@ -152,7 +154,7 @@
       "desc": "Цвет: стальной Длинные ноги",
       "image": "/img/34740416_1920_q70.jpg",
       "unit": "г",
-      "price": 23.37
+      "price": 14.45
     }
   ]
 }
