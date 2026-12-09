@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "korpusa-chasov",
-  "updated": "2026-12-09T12:05:05+10:00",
+  "updated": "2026-12-09T12:09:29+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -9,24 +9,23 @@
       "name": "Корпуса часов со знаком AU",
       "desc": "c механизмом",
       "image": "/img/34740316_1920_q70.jpg",
-      "unit": "шт",
-      "price": 442.88
+      "price": null
     },
     {
       "id": "korpusa-chasov-i-braslety-so-znakom-au-bez-mehanizma",
       "name": "Корпуса часов и браслеты со знаком AU",
       "desc": "без механизма",
       "image": "/img/34740322_1920_q70.jpg",
-      "unit": "шт",
-      "price": 3691.94
+      "unit": "кг",
+      "price": 76961.85
     },
     {
       "id": "korpusa-chasov-so-znakom-au-bez-mehanizma",
       "name": "Корпуса часов со знаком AU",
       "desc": "без механизма",
       "image": "/img/44102307_1920_q70.jpg",
-      "unit": "шт",
-      "price": 4173.09
+      "unit": "кг",
+      "price": 57898.3
     }
   ]
 }
