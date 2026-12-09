@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "microshemi",
-  "updated": "2026-12-09T11:57:50+10:00",
+  "updated": "2026-12-09T12:05:05+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -10,8 +10,8 @@
       "desc": "14 ног 0 подложек",
       "image": "/img/19839679_1920_q70.jpg",
       "unit": "шт",
-      "new": 50.27,
-      "used": 41.94
+      "new": 50.9,
+      "used": 42.63
     },
     {
       "id": "130133-i-podobnye-14-nog-1-podlozhka",
@@ -19,8 +19,8 @@
       "desc": "14 ног 1 подложка",
       "image": "/img/34681339_1920_q70.jpg",
       "unit": "шт",
-      "new": 75.47,
-      "used": 59.59
+      "new": 75.91,
+      "used": 60.15
     },
     {
       "id": "130133-i-podobnye-14-nog-2-podlozhki",
@@ -28,8 +28,8 @@
       "desc": "14 ног 2 подложки",
       "image": "/img/34681341_1920_q70.jpg",
       "unit": "шт",
-      "new": 154.05,
-      "used": 114.06
+      "new": 153.9,
+      "used": 114.21
     },
     {
       "id": "130133-i-podobnye-16-nog-0-podlozhek",
@@ -37,8 +37,8 @@
       "desc": "16 ног 0 подложек",
       "image": "/img/34681343_1920_q70.jpg",
       "unit": "шт",
-      "new": 107.39,
-      "used": 80.76
+      "new": 107.59,
+      "used": 81.16
     },
     {
       "id": "130133-i-podobnye-16-nog-1-podlozhka-ploskaya",
@@ -46,8 +46,8 @@
       "desc": "16 ног 1 подложка (плоская)",
       "image": "/img/34681353_1920_q70.jpg",
       "unit": "шт",
-      "new": 160.97,
-      "used": 121.02
+      "new": 160.77,
+      "used": 121.12
     },
     {
       "id": "130133-i-podobnye-16-nog-1-podlozhka-vypuklaya",
@@ -55,8 +55,8 @@
       "desc": "16 ног 1 подложка (выпуклая)",
       "image": "/img/34681354_1920_q70.jpg",
       "unit": "шт",
-      "new": 86.62,
-      "used": 65.23
+      "new": 86.98,
+      "used": 69.41
     },
     {
       "id": "134-im4-i-podobnye-16-nog-1-podlozhka-vypuklaya",
@@ -64,8 +64,8 @@
       "desc": "16 ног 1 подложка (выпуклая)",
       "image": "/img/34681354_1920_q70.jpg",
       "unit": "шт",
-      "new": 81.23,
-      "used": 69.22
+      "new": 81.63,
+      "used": 73.65
     },
     {
       "id": "133-id3-556-rt7-1-i-podobnye-24-nogi-1-podlozhka",
@@ -73,8 +73,8 @@
       "desc": "24 ноги 1 подложка",
       "image": "/img/34681361_1920_q70.jpg",
       "unit": "шт",
-      "new": 233.44,
-      "used": 183.22
+      "new": 232.7,
+      "used": 182.85
     },
     {
       "id": "140-i-podobnye-12-nog",
@@ -82,8 +82,8 @@
       "desc": "12 ног",
       "image": "/img/34681363_1920_q70.jpg",
       "unit": "шт",
-      "new": 198.76,
-      "used": 103.81
+      "new": 198.27,
+      "used": 104.04
     },
     {
       "id": "140-i-podobnye-8-nog",
@@ -91,32 +91,32 @@
       "desc": "8 ног",
       "image": "/img/34681365_1920_q70.jpg",
       "unit": "шт",
-      "new": 168.44,
-      "used": 97.76
+      "new": 168.18,
+      "used": 104.05
     },
     {
       "id": "142-en-12-nd1-5",
       "name": "142 ЕН 1,2 НД1-5",
       "image": "/img/34681368_1920_q70.jpg",
       "unit": "шт",
-      "new": 114.95,
-      "used": 86.43
+      "new": 115.1,
+      "used": 86.78
     },
     {
       "id": "142-en-3589",
       "name": "142 ЕН 3,5,8,9",
       "image": "/img/34681371_1920_q70.jpg",
       "unit": "шт",
-      "new": 183.53,
-      "used": 137.89
+      "new": 183.16,
+      "used": 137.86
     },
     {
       "id": "537ru3b",
       "name": "537РУ3Б",
       "image": "/img/34681375_1920_q70.jpg",
       "unit": "шт",
-      "new": 77.66,
-      "used": 58.54
+      "new": 78.09,
+      "used": 59.11
     },
     {
       "id": "550up1-i-podobnye-16-nog-zheltyj-niz",
@@ -124,8 +124,8 @@
       "desc": "16 ног желтый низ",
       "image": "/img/34681378_1920_q70.jpg",
       "unit": "шт",
-      "new": 132.47,
-      "used": 99.64
+      "new": 132.48,
+      "used": 99.9
     },
     {
       "id": "556-rt-5-i-podobnye-24-nogi-0-podlozhek",
@@ -133,8 +133,8 @@
       "desc": "24 ноги 0 подложек",
       "image": "/img/34681390_1920_q70.jpg",
       "unit": "шт",
-      "new": 145.72,
-      "used": 109.58
+      "new": 145.63,
+      "used": 109.77
     },
     {
       "id": "564-i-podobnye-14-nog-torecz",
@@ -142,8 +142,8 @@
       "desc": "14 ног (торец)",
       "image": "/img/34681394_1920_q70.jpg",
       "unit": "шт",
-      "new": 107.58,
-      "used": 80.95
+      "new": 107.78,
+      "used": 81.35
     },
     {
       "id": "564-i-podobnye-14-nog-toreczs-1990-goda",
@@ -151,8 +151,8 @@
       "desc": "14 ног (торец) с 1990 года",
       "image": "/img/34681395_1920_q70.jpg",
       "unit": "шт",
-      "new": 65.05,
-      "used": 49.07
+      "new": 65.56,
+      "used": 52.19
     },
     {
       "id": "565-ru-3-keram-korpus",
@@ -160,8 +160,8 @@
       "desc": "керам. корпус",
       "image": "/img/34681398_1920_q70.jpg",
       "unit": "шт",
-      "new": 123.33,
-      "used": 98.88
+      "new": 123.41,
+      "used": 105.25
     },
     {
       "id": "580gf24-i-podobnye-16-nog",
@@ -169,48 +169,48 @@
       "desc": "16 ног",
       "image": "/img/34681404_1920_q70.jpg",
       "unit": "шт",
-      "new": 124.31,
-      "used": 99.69
+      "new": 124.38,
+      "used": 99.94
     },
     {
       "id": "588vs2b",
       "name": "588ВС2Б",
       "image": "/img/34681430_1920_q70.webp",
       "unit": "шт",
-      "new": 284.67,
-      "used": 227.94
+      "new": 283.54,
+      "used": 227.23
     },
     {
       "id": "aoty-aody",
       "name": "АОТы, АОДы",
       "image": "/img/34681463_1920_q70.jpg",
       "unit": "шт",
-      "new": 106.75,
-      "used": 83.47
+      "new": 106.96,
+      "used": 83.85
     },
     {
       "id": "k1zhg",
       "name": "К1ЖГ",
       "image": "/img/34681464_1920_q70.jpg",
       "unit": "шт",
-      "new": 204.33,
-      "used": 153.54
+      "new": 203.8,
+      "used": 153.39
     },
     {
       "id": "k142eh5b",
       "name": "K142EH5B",
       "image": "/img/34681470_1920_q70.jpg",
       "unit": "шт",
-      "new": 156.81,
-      "used": 112.36
+      "new": 156.64,
+      "used": 112.52
     },
     {
       "id": "mikroshemy-importnye",
       "name": "Микросхемы импортные",
       "image": "/img/34681510_1920_q70.jpg",
       "unit": "кг",
-      "new": 25363.31,
-      "used": 25363.31
+      "new": 26172.66,
+      "used": 26172.66
     },
     {
       "id": "1801-i-podobnye-48-nog",
@@ -218,8 +218,8 @@
       "desc": "48 ног",
       "image": "/img/34681517_1920_q70.jpg",
       "unit": "шт",
-      "new": 305.16,
-      "used": 229.08
+      "new": 303.88,
+      "used": 228.36
     },
     {
       "id": "1801-i-podobnye-68-nog",
@@ -227,24 +227,24 @@
       "desc": "68 ног",
       "image": "/img/34681519_1920_q70.jpg",
       "unit": "шт",
-      "new": 404.09,
-      "used": 303.26
+      "new": 402.05,
+      "used": 301.99
     },
     {
       "id": "217-nt",
       "name": "217 НТ",
       "image": "/img/34681522_1920_q70.jpg",
       "unit": "шт",
-      "new": 84.52,
-      "used": 84.52
+      "new": 84.89,
+      "used": 84.89
     },
     {
       "id": "2lp211",
       "name": "2ЛП211",
       "image": "/img/40064970_1920_q70.jpg",
       "unit": "шт",
-      "new": 283.81,
-      "used": 232.93
+      "new": 282.68,
+      "used": 248.02
     },
     {
       "id": "218-i-podobnye-zalitaya-podlozhka",
@@ -252,24 +252,24 @@
       "desc": "залитая подложка",
       "image": "/img/34681530_1920_q70.jpg",
       "unit": "шт",
-      "new": 183.58,
-      "used": 137.92
+      "new": 183.21,
+      "used": 137.89
     },
     {
       "id": "286-ep3",
       "name": "286 ЕП3",
       "image": "/img/34681534_1920_q70.jpg",
       "unit": "шт",
-      "new": 107.56,
-      "used": 80.95
+      "new": 107.76,
+      "used": 81.35
     },
     {
       "id": "435uv",
       "name": "435УВ",
       "image": "/img/34681536_1920_q70.jpg",
       "unit": "шт",
-      "new": 39.02,
-      "used": 29.49
+      "new": 39.73,
+      "used": 30.28
     },
     {
       "id": "565ru-i-podobnye-22-nogi",
@@ -277,8 +277,8 @@
       "desc": "22 ноги",
       "image": "/img/34681544_1920_q70.jpg",
       "unit": "шт",
-      "new": 147.08,
-      "used": 132.45
+      "new": 146.98,
+      "used": 132.46
     },
     {
       "id": "565ru3-i-podobnye-16-nog-bez-podlozhek",
@@ -286,8 +286,8 @@
       "desc": "16 ног без подложек",
       "image": "/img/34681398_1920_q70.jpg",
       "unit": "шт",
-      "new": 125.52,
-      "used": 119.29
+      "new": 125.58,
+      "used": 119.39
     },
     {
       "id": "580-i-podobnye-40-nog",
@@ -295,8 +295,8 @@
       "desc": "40 ног",
       "image": "/img/34681549_1920_q70.jpg",
       "unit": "шт",
-      "new": 281.21,
-      "used": 267.19
+      "new": 280.1,
+      "used": 266.19
     },
     {
       "id": "580va86-i-podobnye-20-nog",
@@ -313,8 +313,8 @@
       "desc": "(8 ног)",
       "image": "/img/34681558_1920_q70.jpg",
       "unit": "шт",
-      "new": 35.61,
-      "used": 26.97
+      "new": 36.35,
+      "used": 27.78
     },
     {
       "id": "k-155-170-172-i-podobnye-plastmass-korpus",
@@ -322,8 +322,8 @@
       "desc": "пластмасс.корпус",
       "image": "/img/34681567_1920_q70.jpg",
       "unit": "кг",
-      "new": 8434.22,
-      "used": 8434.22
+      "new": 9370.83,
+      "used": 8983.52
     },
     {
       "id": "k-573-rf-5-i-podobnyekorichnevyj-korpus",
@@ -331,8 +331,8 @@
       "desc": "коричневый корпус",
       "image": "/img/9614585_1920_q70.jpg",
       "unit": "шт",
-      "new": 40.73,
-      "used": 38.98
+      "new": 41.43,
+      "used": 39.69
     },
     {
       "id": "k-573-rf5-i-podobnye-belyj-korpus",
@@ -340,16 +340,16 @@
       "desc": "белый корпус",
       "image": "/img/9614592_1920_q70.jpg",
       "unit": "шт",
-      "new": 229.1,
-      "used": 172.01
+      "new": 228.38,
+      "used": 171.73
     },
     {
       "id": "k519re",
       "name": "К519РЕ",
       "image": "/img/34681659_1920_q70.jpg",
       "unit": "шт",
-      "new": 153.04,
-      "used": 114.99
+      "new": 152.9,
+      "used": 115.13
     },
     {
       "id": "k565-ru-12-keram-korpus",
@@ -357,8 +357,8 @@
       "desc": "керам. корпус",
       "image": "/img/34681665_1920_q70.jpg",
       "unit": "шт",
-      "new": 136.08,
-      "used": 109.09
+      "new": 136.06,
+      "used": 116.13
     },
     {
       "id": "km1816-40-nog-s-zerkalom",
@@ -366,8 +366,8 @@
       "desc": "40 ног, с зеркалом",
       "image": "/img/34681670_1920_q70.jpg",
       "unit": "шт",
-      "new": 288.36,
-      "used": 230.89
+      "new": 287.2,
+      "used": 230.17
     },
     {
       "id": "km1816ve35-i-podobnye-40-nog",
@@ -375,8 +375,8 @@
       "desc": "40 ног",
       "image": "/img/34681697_1920_q70.jpg",
       "unit": "шт",
-      "new": 305.22,
-      "used": 229.14
+      "new": 303.94,
+      "used": 228.42
     },
     {
       "id": "kts-613-zheltoe-dno",
@@ -384,17 +384,8 @@
       "desc": "желтое дно",
       "image": "/img/34681702_1920_q70.jpg",
       "unit": "шт",
-      "new": 473.23,
-      "used": 378.81
-    },
-    {
-      "id": "otechestvennye-mikroshemy-zheltye-raznye-miks",
-      "name": "Отечественные микросхемы",
-      "desc": "желтые разные (МИКС)",
-      "image": "/img/54776745_1920_q70.jpg",
-      "unit": "кг",
-      "new": 83486.33,
-      "used": 70462.6
+      "new": 470.68,
+      "used": 376.97
     },
     {
       "id": "otechestvennye-chipovye-mikroshemy-v-plast-korpuse-lyubyh-nominalov-na-izlome-belaya-podlozhka",
@@ -402,8 +393,8 @@
       "desc": "любых номиналов на изломе белая подложка",
       "image": "/img/34681721_1920_q70.jpg",
       "unit": "кг",
-      "new": 594.23,
-      "used": 594.23
+      "new": 1589.77,
+      "used": 632.89
     },
     {
       "id": "252pa-i-podobnye-zheltye-nogi",
@@ -411,8 +402,8 @@
       "desc": "желтые ноги",
       "image": "/img/40065209_1920_q70.jpg",
       "unit": "шт",
-      "new": 68.12,
-      "used": 54.72
+      "new": 68.62,
+      "used": 58.21
     },
     {
       "id": "277kt1-i-podobnye-zhltye-nogi-zhltoe-dno",
@@ -420,32 +411,32 @@
       "desc": "желтые ноги, желтое дно",
       "image": "/img/40064987_1920_q70.jpg",
       "unit": "шт",
-      "new": 306.27,
-      "used": 245.22
+      "new": 304.97,
+      "used": 261.13
     },
     {
       "id": "1200czl1-i-podobnye-indikatory",
       "name": "1200ЦЛ1 и подобные индикаторы",
       "image": "/img/40065127_1920_q70.jpg",
       "unit": "шт",
-      "new": 142.6,
-      "used": 114.31
+      "new": 142.53,
+      "used": 121.68
     },
     {
       "id": "1802vr5-i-podobnye",
       "name": "1802ВР5 и подобные",
       "image": "/img/40065158_1920_q70.jpg",
       "unit": "шт",
-      "new": 224.16,
-      "used": 179.49
+      "new": 223.48,
+      "used": 191.13
     },
     {
       "id": "a1146g-i-podobnye-indikatory",
       "name": "А1146Г и подобные индикаторы",
       "image": "/img/40065176_1920_q70.jpg",
       "unit": "шт",
-      "new": 135.12,
-      "used": 108.32
+      "new": 135.11,
+      "used": 115.3
     },
     {
       "id": "k1108pa1-24-nogi",
@@ -453,8 +444,8 @@
       "desc": "24 ноги",
       "image": "/img/40065192_1920_q70.jpg",
       "unit": "шт",
-      "new": 211.68,
-      "used": 188.08
+      "new": 211.09,
+      "used": 200.27
     }
   ]
 }

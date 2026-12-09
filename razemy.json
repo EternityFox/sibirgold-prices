@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "category": "razemy",
-  "updated": "2026-12-09T11:57:50+10:00",
+  "updated": "2026-12-09T12:05:05+10:00",
   "currency": "RUB",
   "items": [
     {
@@ -10,8 +10,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684080_1920_q70.jpg",
       "unit": "шт",
-      "new": 2010.4,
-      "used": 1160.19
+      "new": 1996.29,
+      "used": 1152.47
     },
     {
       "id": "snp-14-112-rozetka-zheltye-kontakty",
@@ -19,8 +19,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684107_1920_q70.jpg",
       "unit": "шт",
-      "new": 3048.06,
-      "used": 1808.65
+      "new": 3026.15,
+      "used": 1796.06
     },
     {
       "id": "snp-17-52-rozetka-zheltye-kontakty",
@@ -28,8 +28,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684119_1920_q70.jpg",
       "unit": "шт",
-      "new": 2015.2,
-      "used": 1550.42
+      "new": 2001.06,
+      "used": 1539.77
     },
     {
       "id": "snp-34-30-rozetka-zheltye-kontakty",
@@ -37,8 +37,8 @@
       "desc": "Желтые контакты",
       "image": "/img/21243470_1920_q70.jpg",
       "unit": "шт",
-      "new": 1007.84,
-      "used": 852.91
+      "new": 1001.27,
+      "used": 847.51
     },
     {
       "id": "snp-34-30-vilka-polnaya-zheltye-kontakty",
@@ -46,8 +46,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684215_1920_q70.jpg",
       "unit": "шт",
-      "new": 534.62,
-      "used": 408.59
+      "new": 531.61,
+      "used": 406.53
     },
     {
       "id": "snp-34-30-vilka-lokalnaya-zheltye-kontakty",
@@ -55,8 +55,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684243_1920_q70.jpg",
       "unit": "шт",
-      "new": 137.95,
-      "used": 137.95
+      "new": 137.92,
+      "used": 137.92
     },
     {
       "id": "snp-34-69-rozetka-zheltye-kontakty",
@@ -64,8 +64,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684273_1920_q70.jpg",
       "unit": "шт",
-      "new": 2404.74,
-      "used": 2058.74
+      "new": 2387.67,
+      "used": 2044.27
     },
     {
       "id": "snp-34-69-vilka-polnaya-zheltye-kontakty",
@@ -73,8 +73,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684320_1920_q70.jpg",
       "unit": "шт",
-      "new": 1198.43,
-      "used": 958.94
+      "new": 1190.43,
+      "used": 952.74
     },
     {
       "id": "snp-34-69-vilka-lokalnaya-zheltye-kontakty",
@@ -82,8 +82,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684322_1920_q70.jpg",
       "unit": "шт",
-      "new": 328.95,
-      "used": 303.13
+      "new": 327.48,
+      "used": 301.85
     },
     {
       "id": "snp-34-90-rozetka-zheltye-kontakty",
@@ -91,8 +91,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684362_1920_q70.jpg",
       "unit": "шт",
-      "new": 3158.81,
-      "used": 2874.78
+      "new": 3136.07,
+      "used": 2854.17
     },
     {
       "id": "snp-34-90-vilka-zheltye-kontakty",
@@ -100,8 +100,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684365_1920_q70.jpg",
       "unit": "шт",
-      "new": 1397.91,
-      "used": 1118.51
+      "new": 1388.41,
+      "used": 1111.11
     },
     {
       "id": "snp-34-113-rozetka-zheltye-kontakty",
@@ -109,8 +109,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684390_1920_q70.jpg",
       "unit": "шт",
-      "new": 3933.42,
-      "used": 3373.1
+      "new": 3904.85,
+      "used": 3348.75
     },
     {
       "id": "snp-34-113-vilka-polnaya-zheltye-kontakty",
@@ -118,8 +118,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684438_1920_q70.jpg",
       "unit": "шт",
-      "new": 1968.76,
-      "used": 1609.85
+      "new": 1954.97,
+      "used": 1598.75
     },
     {
       "id": "snp-34-113-vilka-lokalnaya-zheltye-kontakty",
@@ -127,8 +127,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684441_1920_q70.jpg",
       "unit": "шт",
-      "new": 496.86,
-      "used": 445.22
+      "new": 494.14,
+      "used": 442.88
     },
     {
       "id": "snp-34-135-rozetka-polnaya-zheltye-kontakty",
@@ -136,8 +136,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684580_1920_q70.jpg",
       "unit": "шт",
-      "new": 4700.5,
-      "used": 4029.15
+      "new": 4666.17,
+      "used": 3999.87
     },
     {
       "id": "snp-34-135-vilka-polnaya-zheltye-kontakty",
@@ -145,8 +145,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684582_1920_q70.jpg",
       "unit": "шт",
-      "new": 2350.76,
-      "used": 2015.09
+      "new": 2334.1,
+      "used": 2000.95
     },
     {
       "id": "snp-34-135-vilka-lokalnaya-zheltye-kontakty",
@@ -154,8 +154,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684585_1920_q70.jpg",
       "unit": "шт",
-      "new": 594.71,
-      "used": 553.4
+      "new": 591.25,
+      "used": 550.25
     },
     {
       "id": "snp-41-120-rozetka-zheltye-kontakty",
@@ -163,8 +163,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684590_1920_q70.jpg",
       "unit": "шт",
-      "new": 5371.8,
-      "used": 4726.28
+      "new": 5332.43,
+      "used": 4691.76
     },
     {
       "id": "snp-59-32-rozetka-zheltye-kontakty",
@@ -172,8 +172,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684597_1920_q70.jpg",
       "unit": "шт",
-      "new": 894.29,
-      "used": 677.39
+      "new": 888.57,
+      "used": 673.3
     },
     {
       "id": "snp-59-32-vilka-zheltye-kontakty",
@@ -181,8 +181,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684599_1920_q70.jpg",
       "unit": "шт",
-      "new": 467.32,
-      "used": 373.64
+      "new": 464.81,
+      "used": 371.84
     },
     {
       "id": "snp-59-48-rozetka-zheltye-kontakty",
@@ -190,8 +190,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684611_1920_q70.jpg",
       "unit": "шт",
-      "new": 1338.66,
-      "used": 1008.15
+      "new": 1329.6,
+      "used": 1001.58
     },
     {
       "id": "snp-59-48-vilka-zheltye-kontakty",
@@ -199,8 +199,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684614_1920_q70.jpg",
       "unit": "шт",
-      "new": 937.1,
-      "used": 705.74
+      "new": 931.06,
+      "used": 701.44
     },
     {
       "id": "snp-59-64-rozetka-zheltye-kontakty",
@@ -208,8 +208,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684641_1920_q70.jpg",
       "unit": "шт",
-      "new": 1771.06,
-      "used": 1584.61
+      "new": 1758.75,
+      "used": 1573.71
     },
     {
       "id": "snp-59-64-vilka-zheltye-kontakty",
@@ -217,8 +217,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684646_1920_q70.jpg",
       "unit": "шт",
-      "new": 884.9,
-      "used": 785.29
+      "new": 879.25,
+      "used": 780.4
     },
     {
       "id": "snp-59-96-vilka-zheltye-kontakty",
@@ -226,8 +226,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684658_1920_q70.jpg",
       "unit": "шт",
-      "new": 1329.25,
-      "used": 1196.44
+      "new": 1320.27,
+      "used": 1188.45
     },
     {
       "id": "snp-59-96-rozetka-zheltye-kontakty",
@@ -235,8 +235,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684678_1920_q70.jpg",
       "unit": "шт",
-      "new": 2657.34,
-      "used": 1993.29
+      "new": 2638.37,
+      "used": 1979.31
     },
     {
       "id": "snp-59-135-rozetka-zheltye-kontakty",
@@ -244,8 +244,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684710_1920_q70.jpg",
       "unit": "шт",
-      "new": 4649.47,
-      "used": 4087.58
+      "new": 4615.52,
+      "used": 4057.86
     },
     {
       "id": "snp-59-135-vilka-zheltye-kontakty",
@@ -253,8 +253,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684713_1920_q70.jpg",
       "unit": "шт",
-      "new": 2325.29,
-      "used": 1840.03
+      "new": 2308.82,
+      "used": 1827.2
     },
     {
       "id": "snp-49-56-do-90-goda-zheltye-kontakty",
@@ -262,8 +262,8 @@
       "desc": "до 90 года желтые контакты",
       "image": "/img/41137360_1920_q70.jpg",
       "unit": "контакт",
-      "new": 3.55,
-      "used": 1.91
+      "new": 4.54,
+      "used": 1.97
     },
     {
       "id": "snp1-snp3-rozetka-i-podobnye-zheltye-kontakty",
@@ -271,8 +271,8 @@
       "desc": "Желтые контакты",
       "image": "/img/36354255_1920_q70.jpg",
       "unit": "контакт",
-      "new": 15.62,
-      "used": 8.22
+      "new": 16.51,
+      "used": 9.16
     },
     {
       "id": "snp1-snp3-vilka-i-podobnye-zheltye-kontakty",
@@ -280,8 +280,8 @@
       "desc": "Желтые контакты",
       "image": "/img/36354281_1920.png",
       "unit": "контакт",
-      "new": 11.92,
-      "used": 6.39
+      "new": 12.84,
+      "used": 7.34
     },
     {
       "id": "snp-vilka-ligatura-zheltye-kontakty",
@@ -289,8 +289,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684732_1920_q70.jpg",
       "unit": "кг",
-      "new": 139701.26,
-      "used": 111761.24
+      "new": 139651.12,
+      "used": 111921.13
     },
     {
       "id": "snp-rozetka-ligatura-zheltye-kontakty",
@@ -298,8 +298,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684738_1920_q70.jpg",
       "unit": "кг",
-      "new": 232834.5,
-      "used": 186267.8
+      "new": 232084.27,
+      "used": 185867.62
     },
     {
       "id": "sno-54-60-rozetka-zheltye-kontakty",
@@ -307,8 +307,8 @@
       "desc": "Желтые контакты",
       "image": "/img/9619785_1920_q70.jpg",
       "unit": "шт",
-      "new": 666.27,
-      "used": 533.22
+      "new": 662.27,
+      "used": 530.22
     },
     {
       "id": "sno-59-135-rozetka-zheltye-kontakty",
@@ -316,8 +316,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684804_1920_q70.jpg",
       "unit": "шт",
-      "new": 5313.37,
-      "used": 4802.56
+      "new": 5274.43,
+      "used": 4767.46
     },
     {
       "id": "sno-60-rozetka-zheltye-kontakty",
@@ -325,8 +325,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684817_1920_q70.jpg",
       "unit": "контакт",
-      "new": 32.93,
-      "used": 26.54
+      "new": 33.69,
+      "used": 28.2
     },
     {
       "id": "sno-60-rozetka-ligatura-zheltye-kontakty",
@@ -334,8 +334,8 @@
       "desc": "Желтые контакты",
       "image": "/img/19862128_1920_q70.jpg",
       "unit": "кг",
-      "new": 250443.61,
-      "used": 250443.61
+      "new": 249561.02,
+      "used": 266755.99
     },
     {
       "id": "sno-64-16-rozetka-zheltye-kontakty",
@@ -343,8 +343,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684836_1920_q70.jpg",
       "unit": "шт",
-      "new": 491.26,
-      "used": 422.3
+      "new": 488.57,
+      "used": 420.13
     },
     {
       "id": "sno-64-32-rozetka-zheltye-kontakty",
@@ -352,8 +352,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684842_1920_q70.jpg",
       "unit": "шт",
-      "new": 998.84,
-      "used": 799.27
+      "new": 992.34,
+      "used": 794.27
     },
     {
       "id": "sno-64-48-rozetka-zheltye-kontakty",
@@ -361,8 +361,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684861_1920_q70.jpg",
       "unit": "шт",
-      "new": 1531.02,
-      "used": 1225.01
+      "new": 1520.52,
+      "used": 1216.81
     },
     {
       "id": "sno-64-64-rozetka-zheltye-kontakty",
@@ -370,8 +370,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684879_1920_q70.jpg",
       "unit": "шт",
-      "new": 1993.13,
-      "used": 1686.64
+      "new": 1979.15,
+      "used": 1674.97
     },
     {
       "id": "sno-64-96-rozetka-zheltye-kontakty",
@@ -379,8 +379,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684881_1920_q70.jpg",
       "unit": "шт",
-      "new": 3127.49,
-      "used": 2502.17
+      "new": 3104.99,
+      "used": 2484.37
     },
     {
       "id": "sno-64-96-vilka-zheltye-kontakty",
@@ -388,8 +388,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684901_1920_q70.jpg",
       "unit": "шт",
-      "new": 1329.19,
-      "used": 1196.38
+      "new": 1320.21,
+      "used": 1188.39
     },
     {
       "id": "sno-68-18366472-vilka-zheltye-kontakty",
@@ -397,8 +397,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684937_1920_q70.jpg",
       "unit": "контакт",
-      "new": 18.12,
-      "used": 15.82
+      "new": 18.99,
+      "used": 16.71
     },
     {
       "id": "sno-68-18366472-rozetka-zheltye-kontakty",
@@ -406,8 +406,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684817_1920_q70.jpg",
       "unit": "контакт",
-      "new": 33.03,
-      "used": 26.65
+      "new": 33.79,
+      "used": 27.46
     },
     {
       "id": "onp-256-rozetka-zheltye-kontakty",
@@ -415,8 +415,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684960_1920_q70.jpg",
       "unit": "шт",
-      "new": 10644.72,
-      "used": 8515.96
+      "new": 10565.71,
+      "used": 8452.95
     },
     {
       "id": "onp-256-vilka-zheltye-kontakty",
@@ -424,8 +424,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684964_1920_q70.jpg",
       "unit": "шт",
-      "new": 1398.06,
-      "used": 1118.67
+      "new": 1388.56,
+      "used": 1111.26
     },
     {
       "id": "onp-ns-1-94-zheltye-kontakty",
@@ -433,8 +433,8 @@
       "desc": "Желтые контакты",
       "image": "/img/19862928_1920_q70.jpg",
       "unit": "шт",
-      "new": 3992.5,
-      "used": 3194.22
+      "new": 3963.49,
+      "used": 3171.21
     },
     {
       "id": "onp-ns-1-108-zheltye-kontakty",
@@ -442,8 +442,8 @@
       "desc": "Желтые контакты",
       "image": "/img/21245988_1920_q70.jpg",
       "unit": "шт",
-      "new": 4649.44,
-      "used": 3985.39
+      "new": 4615.49,
+      "used": 3956.44
     },
     {
       "id": "rppm-16-288-rozetka-zheltye-kontakty",
@@ -451,8 +451,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685044_1920_q70.jpg",
       "unit": "шт",
-      "new": 9744.93,
-      "used": 8352.92
+      "new": 9228.66,
+      "used": 7910.54
     },
     {
       "id": "rppm-16-288-rozetka-s-1990-goda-zheltye-kontakty",
@@ -460,8 +460,8 @@
       "desc": "с 1990 года Желтые контакты",
       "image": "/img/19863080_1920_q70.jpg",
       "unit": "шт",
-      "new": 8799.52,
-      "used": 6947.84
+      "new": 8734.38,
+      "used": 6896.62
     },
     {
       "id": "rppm-17-48-3-rozetka-zheltye-kontakty",
@@ -469,8 +469,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685056_1920_q70.jpg",
       "unit": "шт",
-      "new": 1198.32,
-      "used": 958.83
+      "new": 1190.32,
+      "used": 952.63
     },
     {
       "id": "rppm-17-52-3-rozetka-zheltye-kontakty",
@@ -478,8 +478,8 @@
       "desc": "Желтые контакты",
       "image": "/img/19863216_1920_q70.jpg",
       "unit": "шт",
-      "new": 1329.23,
-      "used": 1175.99
+      "new": 1320.25,
+      "used": 1168.16
     },
     {
       "id": "rppm-10-144-zheltye-kontakty",
@@ -487,8 +487,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685122_1920_q70.jpg",
       "unit": "шт",
-      "new": 7917.41,
-      "used": 6334.14
+      "new": 7858.9,
+      "used": 6287.54
     },
     {
       "id": "rppg-2-48-rozetka-stalnogo-czveta-dlinnye-nogi",
@@ -496,8 +496,8 @@
       "desc": "стального цвета, длинные ноги",
       "image": "/img/21246137_1920_q70.jpg",
       "unit": "шт",
-      "new": 186.13,
-      "used": 108.42
+      "new": 214.18,
+      "used": 125.11
     },
     {
       "id": "rppg-2-48-rozetka-stalnogo-czveta-korotkie-nogi",
@@ -505,8 +505,8 @@
       "desc": "стального цвета, короткие ноги",
       "image": "/img/9619983_1920_q70.jpg",
       "unit": "шт",
-      "new": 81.7,
-      "used": 81.7
+      "new": 94.51,
+      "used": 94.51
     },
     {
       "id": "rppg-2-48-rozetka-zheltogo-czveta",
@@ -514,16 +514,8 @@
       "desc": "желтого цвета",
       "image": "/img/34685151_1920_q70.jpg",
       "unit": "шт",
-      "new": 2657.36,
-      "used": 2315.12
-    },
-    {
-      "id": "grpm1-61go2-v-i-podobnye-zheltye-voloski",
-      "name": "ГРПМ1-61ГО2-В и подобные",
-      "desc": "желтые волоски",
-      "image": "/img/43362429_1920_q70.jpg",
-      "unit": "контакт",
-      "price": 2.38
+      "new": 2638.39,
+      "used": 2298.72
     },
     {
       "id": "grppm-7-90sha1-vilka-zheltye-kontakty",
@@ -531,8 +523,8 @@
       "desc": "Желтые контакты",
       "image": "/img/19863656_1920_q70.jpg",
       "unit": "шт",
-      "new": 533.27,
-      "used": 426.83
+      "new": 530.27,
+      "used": 424.63
     },
     {
       "id": "grppm-7-90g1-rozetka-zheltye-kontakty",
@@ -540,8 +532,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685193_1920.png",
       "unit": "шт",
-      "new": 1664.25,
-      "used": 1331.63
+      "new": 1652.75,
+      "used": 1322.63
     },
     {
       "id": "grppm-7-90-rozetka-ligatura-zheltye-kontakty",
@@ -549,8 +541,8 @@
       "desc": "Желтые контакты",
       "image": "/img/21246320_1920_q70.jpg",
       "unit": "кг",
-      "new": 117395.85,
-      "used": 117395.85
+      "new": 117513.38,
+      "used": 117513.38
     },
     {
       "id": "rppm-16-72-rozetka-zheltye-kontakty",
@@ -558,8 +550,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685215_1920_q70.jpg",
       "unit": "шт",
-      "new": 2325.08,
-      "used": 1916.44
+      "new": 2308.61,
+      "used": 1903.04
     },
     {
       "id": "rps-1-37-polnyj-zheltye-kontakty",
@@ -567,8 +559,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685446_1920_q70.jpg",
       "unit": "шт",
-      "new": 545.12,
-      "used": 473.61
+      "new": 542.03,
+      "used": 471.05
     },
     {
       "id": "rps-1-37-lokalnyj-zheltye-kontakty",
@@ -576,8 +568,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685448_1920_q70.jpg",
       "unit": "шт",
-      "new": 267.06,
-      "used": 213.85
+      "new": 266.06,
+      "used": 213.25
     },
     {
       "id": "onp-vg-37-140-rozetka-zheltye-kontakty",
@@ -585,8 +577,8 @@
       "desc": "Желтые контакты",
       "image": "/img/21246638_1920_q70.jpg",
       "unit": "шт",
-      "new": 3593.13,
-      "used": 2874.67
+      "new": 3567.12,
+      "used": 2854.07
     },
     {
       "id": "onp-vs-224-rozetka-zheltye-kontakty",
@@ -594,8 +586,8 @@
       "desc": "Желтые контакты",
       "image": "/img/21246650_1920_q70.jpg",
       "unit": "шт",
-      "new": 7698.87,
-      "used": 6922.44
+      "new": 7642.0,
+      "used": 6871.41
     },
     {
       "id": "onp-vs-224-vilka-zheltye-kontakty",
@@ -603,8 +595,8 @@
       "desc": "Желтые контакты",
       "image": "/img/21246667_1920_q70.jpg",
       "unit": "шт",
-      "new": 1331.36,
-      "used": 1065.27
+      "new": 1322.36,
+      "used": 1058.27
     },
     {
       "id": "onp-kg-vilka-zheltye-kontakty",
@@ -612,8 +604,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685532_1920_q70.jpg",
       "unit": "контакт",
-      "new": 7.66,
-      "used": 6.33
+      "new": 8.61,
+      "used": 7.29
     },
     {
       "id": "onp-kr-zheltye-kontakty",
@@ -621,8 +613,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685549_1920_q70.jpg",
       "unit": "контакт",
-      "new": 7.21,
-      "used": 7.21
+      "new": 8.16,
+      "used": 8.16
     },
     {
       "id": "rs-kolodka-zheltye-kontakty",
@@ -630,8 +622,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685581_1920_q70.jpg",
       "unit": "контакт",
-      "new": 9.04,
-      "used": 7.47
+      "new": 8.8,
+      "used": 7.48
     },
     {
       "id": "rs-kolodka-ligatura-zheltye-kontakty",
@@ -639,8 +631,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685582_1920_q70.jpg",
       "unit": "кг",
-      "new": 187832.97,
-      "used": 187832.97
+      "new": 187421.02,
+      "used": 187421.02
     },
     {
       "id": "ukraina-rozetka-zheltye-kontakty",
@@ -648,8 +640,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685590_1920_q70.jpg",
       "unit": "контакт",
-      "new": 27.51,
-      "used": 22.19
+      "new": 28.31,
+      "used": 23.03
     },
     {
       "id": "rpm-32-zheltye-kontakty",
@@ -657,8 +649,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685598_1920_q70.jpg",
       "unit": "шт",
-      "new": 865.98,
-      "used": 693.01
+      "new": 860.48,
+      "used": 688.81
     },
     {
       "id": "shr-rs-vilka-kont-zheltogo-czveta",
@@ -666,8 +658,8 @@
       "desc": "контур желтого цвета",
       "image": "/img/34685609_1920_q70.jpg",
       "unit": "контакт",
-      "new": 16.55,
-      "used": 16.55
+      "new": 17.43,
+      "used": 17.43
     },
     {
       "id": "shr-rs-vilka-ligatura-zheltye-kontakty",
@@ -675,8 +667,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685634_1920_q70.jpg",
       "unit": "кг",
-      "new": 62611.53,
-      "used": 62611.53
+      "new": 63140.88,
+      "used": 63140.88
     },
     {
       "id": "shr-rs-rozetka-kont-zheltogo-czveta",
@@ -684,8 +676,8 @@
       "desc": "контур желтого цвета",
       "image": "/img/34685637_1920_q70.jpg",
       "unit": "контакт",
-      "new": 26.57,
-      "used": 26.57
+      "new": 27.38,
+      "used": 27.38
     },
     {
       "id": "shr-rs-rozetka-ligatura-zheltye-kontakty",
@@ -693,8 +685,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685643_1920_q70.jpg",
       "unit": "кг",
-      "new": 125222.29,
-      "used": 125222.29
+      "new": 125281.0,
+      "used": 125281.0
     },
     {
       "id": "shr-mr-vilka-kont-zheltogo-czveta",
@@ -702,17 +694,17 @@
       "desc": "контур желтого цвета",
       "image": "/img/34685701_1920_q70.jpg",
       "unit": "контакт",
-      "new": 13.43,
-      "used": 13.43
+      "new": 14.33,
+      "used": 14.24
     },
     {
       "id": "shr-mr-vilka-kont-zheltogo-czveta-2",
       "name": "ШР МР вилка",
       "desc": "контур желтого цвета",
       "image": "/img/34685709_1920_q70.jpg",
-      "unit": "кг",
-      "new": 50089.68,
-      "used": 50089.68
+      "unit": "контакт",
+      "new": 14.57,
+      "used": 53352.16
     },
     {
       "id": "shr-mr-rozetka-kont-zheltogo-czveta",
@@ -720,8 +712,8 @@
       "desc": "контур желтого цвета",
       "image": "/img/34685652_1920_q70.jpg",
       "unit": "контакт",
-      "new": 29.33,
-      "used": 29.33
+      "new": 30.12,
+      "used": 30.12
     },
     {
       "id": "shr-mr-rozetka-ligatura-zheltye-kontakty",
@@ -729,16 +721,16 @@
       "desc": "Желтые контакты",
       "image": "/img/13843737_1920_q70.jpg",
       "unit": "кг",
-      "new": 100177.89,
-      "used": 100177.89
+      "new": 100424.85,
+      "used": 100424.85
     },
     {
       "id": "lamel-zheltaya-importnaya",
       "name": "Ламель желтая импортная",
       "image": "/img/34685739_1920_q70.jpg",
       "unit": "кг",
-      "new": 9143.11,
-      "used": 9143.11
+      "new": 10074.39,
+      "used": 10074.39
     },
     {
       "id": "lamel-zheltaya-importnaya-s-videokart-modulej-pamyati",
@@ -746,32 +738,32 @@
       "desc": "с видеокарт, модулей памяти",
       "image": "/img/54776753_1920_q70.jpg",
       "unit": "кг",
-      "new": 695.74,
-      "used": 695.74
+      "new": 1690.51,
+      "used": 740.99
     },
     {
       "id": "lamel-zheltaya-otechestvennaya",
       "name": "Ламель желтая отечественная",
       "image": "/img/34685741_1920_q70.jpg",
       "unit": "кг",
-      "new": 31998.89,
-      "used": 31998.89
+      "new": 32758.37,
+      "used": 32758.37
     },
     {
       "id": "lamel-belaya",
       "name": "Ламель белая",
       "image": "/img/34685739_1920_q70.jpg",
       "unit": "кг",
-      "new": 2168.18,
-      "used": 2168.18
+      "new": 3484.96,
+      "used": 3484.96
     },
     {
       "id": "importnye-razemy-zheltogo-czveta-ligatura",
       "name": "Импортные разъемы желтого цвета лигатура",
       "image": "/img/34685748_1920_q70.jpg",
       "unit": "кг",
-      "new": 18784.36,
-      "used": 18784.36
+      "new": 19643.17,
+      "used": 19643.17
     },
     {
       "id": "rppm-ligatura-zheltye-kontakty",
@@ -779,8 +771,8 @@
       "desc": "Желтые контакты",
       "image": "/img/9620288_1920_q70.jpg",
       "unit": "кг",
-      "new": 172963.22,
-      "used": 138370.81
+      "new": 172663.05,
+      "used": 138330.68
     },
     {
       "id": "eltra-zheltye-kontakty",
@@ -788,8 +780,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685765_1920_q70.jpg",
       "unit": "контакт",
-      "new": 5.06,
-      "used": 5.06
+      "new": 6.03,
+      "used": 6.03
     },
     {
       "id": "razem-rr-rozetka-lokalnyj-zheltye-kontakty",
@@ -797,8 +789,8 @@
       "desc": "Желтые контакты",
       "image": "/img/19874714_1920_q70.jpg",
       "unit": "контакт",
-      "new": 3.6,
-      "used": 1.96
+      "new": 4.59,
+      "used": 2.96
     },
     {
       "id": "razem-rr-vilka-lokalnyj-zheltye-kontakty",
@@ -806,8 +798,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685788_1920_q70.jpg",
       "unit": "контакт",
-      "new": 3.68,
-      "used": 2.04
+      "new": 4.67,
+      "used": 3.04
     },
     {
       "id": "razem-rr-rozet-ligatura-zheltye-kontakty",
@@ -815,8 +807,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34684738_1920_q70.jpg",
       "unit": "кг",
-      "new": 25045.18,
-      "used": 25045.18
+      "new": 25856.92,
+      "used": 25856.92
     },
     {
       "id": "razem-rr-vilka-ligatura-zheltye-kontakty",
@@ -824,8 +816,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685794_1920_q70.jpg",
       "unit": "кг",
-      "new": 12521.55,
-      "used": 12521.55
+      "new": 13427.43,
+      "used": 13427.43
     },
     {
       "id": "rpm-23-rozetka-zheltye-kontakty",
@@ -833,8 +825,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685835_1920_q70.jpg",
       "unit": "контакт",
-      "new": 24.25,
-      "used": 19.6
+      "new": 25.07,
+      "used": 20.46
     },
     {
       "id": "rpn-23-vilka-zheltye-kontakty",
@@ -842,8 +834,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685837_1920_q70.jpg",
       "unit": "контакт",
-      "new": 15.04,
-      "used": 12.24
+      "new": 15.93,
+      "used": 13.16
     },
     {
       "id": "rpn-23-rozetka-zheltye-kontakty",
@@ -851,8 +843,8 @@
       "desc": "Желтые контакты",
       "image": "/img/19875883_1920_q70.jpg",
       "unit": "контакт",
-      "new": 24.24,
-      "used": 19.59
+      "new": 25.06,
+      "used": 20.45
     },
     {
       "id": "6r-100-vilka-lokalnyj-kontakty-zheltogo-czveta",
@@ -860,8 +852,8 @@
       "desc": "контакты желтого цвета",
       "image": "/img/34685853_1920_q70.jpg",
       "unit": "шт",
-      "new": 1331.26,
-      "used": 1065.17
+      "new": 1322.26,
+      "used": 1058.17
     },
     {
       "id": "6r-100a-rozetka-kontakty-zheltogo-czveta",
@@ -869,8 +861,8 @@
       "desc": "контакты желтого цвета",
       "image": "/img/34685856_1920_q70.jpg",
       "unit": "шт",
-      "new": 5322.78,
-      "used": 4258.4
+      "new": 5283.77,
+      "used": 4227.39
     },
     {
       "id": "sk-64-140-9-kontakty-zheltogo-czveta-lokalnyj",
@@ -878,8 +870,8 @@
       "desc": "контакты желтого цвета",
       "image": "/img/34685879_1920_q70.jpg",
       "unit": "шт",
-      "new": 287.2,
-      "used": 287.2
+      "new": 286.05,
+      "used": 286.05
     },
     {
       "id": "rg-1n-rozetka-zheltye-kontakty",
@@ -887,8 +879,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685880_1920_q70.jpg",
       "unit": "шт",
-      "new": 741.62,
-      "used": 562.84
+      "new": 737.05,
+      "used": 559.61
     },
     {
       "id": "tan-2-rozetka-zheltye-kontakty",
@@ -896,8 +888,8 @@
       "desc": "Желтые контакты",
       "image": "/img/19876083_1920_q70.jpg",
       "unit": "шт",
-      "new": 599.83,
-      "used": 599.83
+      "new": 596.32,
+      "used": 596.32
     },
     {
       "id": "tan-2-vilka-zheltye-kontakty",
@@ -905,8 +897,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685911_1920_q70.jpg",
       "unit": "шт",
-      "new": 333.79,
-      "used": 333.79
+      "new": 332.29,
+      "used": 332.29
     },
     {
       "id": "rpm-7-vilka-zheltye-kontakty",
@@ -914,8 +906,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685943_1920_q70.jpg",
       "unit": "контакт",
-      "new": 15.32,
-      "used": 15.32
+      "new": 16.21,
+      "used": 16.21
     },
     {
       "id": "rpm-7-rozetka-zheltye-kontakty",
@@ -923,8 +915,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685947_1920_q70.jpg",
       "unit": "контакт",
-      "new": 24.4,
-      "used": 19.75
+      "new": 25.22,
+      "used": 20.61
     },
     {
       "id": "rpm-12-32-vilka-zheltye-kontakty",
@@ -932,8 +924,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685955_1920_q70.jpg",
       "unit": "контакт",
-      "new": 22.84,
-      "used": 18.46
+      "new": 23.68,
+      "used": 19.32
     },
     {
       "id": "rpm-12-32-rozetka-zheltye-kontakty",
@@ -941,8 +933,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685957_1920_q70.jpg",
       "unit": "контакт",
-      "new": 24.24,
-      "used": 19.59
+      "new": 25.06,
+      "used": 20.45
     },
     {
       "id": "onp-ng-79-34-r-zheltye-kontakty",
@@ -950,8 +942,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685986_1920_q70.jpg",
       "unit": "контакт",
-      "new": 7.81,
-      "used": 7.81
+      "new": 8.76,
+      "used": 8.76
     },
     {
       "id": "rs-16-1-zheltye-kontakty",
@@ -959,8 +951,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34685992_1920_q70.jpg",
       "unit": "контакт",
-      "new": 7.45,
-      "used": 6.12
+      "new": 8.4,
+      "used": 7.08
     },
     {
       "id": "snp37-24-v-zheltye-kontakty",
@@ -968,8 +960,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686007_1920_q70.jpg",
       "unit": "шт",
-      "new": 699.5,
-      "used": 559.8
+      "new": 695.25,
+      "used": 556.6
     },
     {
       "id": "snp337-6767rp117-zheltye-kontakty",
@@ -977,8 +969,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686011_1920_q70.jpg",
       "unit": "контакт",
-      "new": 16.53,
-      "used": 16.53
+      "new": 17.41,
+      "used": 17.41
     },
     {
       "id": "uk1-1-zheltye-kontakty",
@@ -986,8 +978,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686024_1920_q70.jpg",
       "unit": "контакт",
-      "new": 8.98,
-      "used": 8.98
+      "new": 9.92,
+      "used": 9.92
     },
     {
       "id": "onp-ks-66-90-vilka-zheltye-kontakty",
@@ -995,8 +987,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686025_1920_q70.jpg",
       "unit": "контакт",
-      "new": 7.92,
-      "used": 7.92
+      "new": 8.87,
+      "used": 8.87
     },
     {
       "id": "sno-54-60-vilka-zheltye-kontakty",
@@ -1004,8 +996,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686079_1920_q70.jpg",
       "unit": "шт",
-      "new": 884.57,
-      "used": 802.84
+      "new": 878.92,
+      "used": 797.81
     },
     {
       "id": "sno-58-46-vilka-zheltye-kontakty",
@@ -1013,8 +1005,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686088_1920_q70.jpg",
       "unit": "шт",
-      "new": 637.16,
-      "used": 563.09
+      "new": 633.37,
+      "used": 559.86
     },
     {
       "id": "sno-58-46-rozetka-zheltye-kontakty",
@@ -1022,8 +1014,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686083_1920_q70.jpg",
       "unit": "шт",
-      "new": 1589.42,
-      "used": 1272.72
+      "new": 1578.48,
+      "used": 1264.16
     },
     {
       "id": "sno-58-69-vilka-zheltye-kontakty",
@@ -1031,8 +1023,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686116_1920_q70.jpg",
       "unit": "шт",
-      "new": 973.97,
-      "used": 859.04
+      "new": 967.65,
+      "used": 853.59
     },
     {
       "id": "sno-58-90-vilka-zheltye-kontakty",
@@ -1040,8 +1032,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686121_1920_q70.jpg",
       "unit": "шт",
-      "new": 2503.98,
-      "used": 1737.76
+      "new": 2486.16,
+      "used": 1725.71
     },
     {
       "id": "tesla-byvaet-temno-zelenogo-czveta",
@@ -1049,8 +1041,8 @@
       "desc": "бывает темно — зеленого цвета",
       "image": "/img/34686140_1920_q70.jpg",
       "unit": "контакт",
-      "new": 2.64,
-      "used": 1.73
+      "new": 3.63,
+      "used": 2.72
     },
     {
       "id": "onp-vg-zheltye-kontakty-rozetka",
@@ -1058,8 +1050,8 @@
       "desc": "Вилка",
       "image": "/img/19891945_1920_q70.jpg",
       "unit": "контакт",
-      "new": 15.15,
-      "used": 12.7
+      "new": 16.05,
+      "used": 13.47
     },
     {
       "id": "onp-vg-zheltye-kontakty",
@@ -1067,8 +1059,8 @@
       "desc": "Розетка",
       "image": "/img/19891945_1920_q70.jpg",
       "unit": "контакт",
-      "new": 18.75,
-      "used": 15.68
+      "new": 19.61,
+      "used": 16.65
     },
     {
       "id": "sno-58-90-rozetka-zheltye-kontakty",
@@ -1076,8 +1068,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686165_1920_q70.jpg",
       "unit": "шт",
-      "new": 2504.11,
-      "used": 1993.3
+      "new": 2486.29,
+      "used": 1979.32
     },
     {
       "id": "sno-59-69-rozetka-zheltye-kontakty",
@@ -1085,8 +1077,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686168_1920_q70.jpg",
       "unit": "шт",
-      "new": 2146.24,
-      "used": 1980.23
+      "new": 2131.11,
+      "used": 1966.35
     },
     {
       "id": "sno-58-90-vilka-zheltye-kontakty-2",
@@ -1094,8 +1086,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686121_1920_q70.jpg",
       "unit": "шт",
-      "new": 1548.71,
-      "used": 1329.06
+      "new": 1538.07,
+      "used": 1320.08
     },
     {
       "id": "sno-59-135-vilka-zheltye-kontakty",
@@ -1103,8 +1095,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686179_1920_q70.jpg",
       "unit": "шт",
-      "new": 2325.31,
-      "used": 1993.29
+      "new": 2308.84,
+      "used": 1979.31
     },
     {
       "id": "snp-58-32-lokalnaya-zheltye-kontakty",
@@ -1112,8 +1104,8 @@
       "desc": "Желтые контакты",
       "image": "/img/34686198_1920_q70.jpg",
       "unit": "шт",
-      "new": 79.39,
-      "used": 79.39
+      "new": 79.81,
+      "used": 79.81
     },
     {
       "id": "snp-58-64-lokalnaya-zheltye-kontakty",
@@ -1122,7 +1114,7 @@
       "image": "/img/34686211_1920_q70.jpg",
       "unit": "шт",
       "new": 133.88,
-      "used": 107.28
+      "used": 107.48
     }
   ]
 }
