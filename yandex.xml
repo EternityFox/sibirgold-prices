@@ -1,0 +1,2080 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-11T11:20+10:00">
+  <shop>
+    <name>Сибирь Голд</name>
+    <company>Сибирь Голд</company>
+    <url>https://sibirgold.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Конденсаторы</category>
+      <category id="2">Транзисторы</category>
+      <category id="3">Микросхемы</category>
+      <category id="4">Реле</category>
+      <category id="5">Серебро техническое</category>
+    </categories>
+    <offers>
+      <offer id="kondensatory-km-zelenye-obshhaya-gruppa-gruppa-n90-f-u-i-t-p" available="true">
+        <name>Конденсаторы КМ зеленые общая группа, группа: Н90- F- U и т.п. (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>92255.82</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34669753_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ зеленые общая группа (группа: Н90- F- U и т.п.) — принимаем: 92 255,82 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="kondensatory-km-zelenye-gruppy-v-m1500-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы КМ зеленые группы V- M1500, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>111275.53</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34669756_1920_q70.jpg</picture>
+        <description>Покупаем конденсаторы КМ зеленые группы V- M1500 (размер: мелкий, средний, крупный): 111 275,53 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Итоговая цена зависит от года выпуска и состояния деталей. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="kondensatory-km-zelenye-gruppy-n30-razmer-melkij-srednij-krupnyjkm-zelenye-n30" available="true">
+        <name>Конденсаторы КМ зеленые группы Н30, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>129789.67</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34669761_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ зеленые группы Н30 (размер: мелкий, средний, крупный). Покупаем дорого: 129 789,67 ₽ за кг. Итоговая цена зависит от года выпуска и состояния деталей. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="kondensatory-km-zelenye-gruppy-n30-68n-68nm-68n-razmer-krupnyj" available="true">
+        <name>Конденсаторы КМ зеленые группы Н30 68n- 68nM- 68Н, размер: крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>129768.45</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34840789_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы КМ зеленые группы Н30 68n- 68nM- 68Н (размер: крупный). Цена сегодня: 129 768,45 ₽ за кг. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Выплату получаете сразу. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="kondensatory-km-zelenye-gruppy-d-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы КМ зеленые группы D, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>119540.59</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34669792_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ зеленые группы D (размер: мелкий, средний, крупный). Покупаем дорого: 119 540,59 ₽ за кг. Принимаем новые и б/у детали, отсортированные или миксом. Работаем напрямую с аффинажным заводом, без посредников. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="kondensatory-km-zelenye-gruppy-3-3v-4-4v-6-5v-6-6v-22n-razmer-krupnyj-melkij" available="true">
+        <name>Конденсаторы КМ зеленые группы 3, 3В, 4, 4В, 6, 5В, 6, 6В - 22n, размер: крупный, мелкий (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>119540.61</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34669838_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ зеленые группы 3, 3В, 4, 4В, 6, 5В, 6, 6В - 22n (размер: крупный, мелкий). Покупаем дорого: 119 540,61 ₽ за кг. Каждый этап приёма показываем и объясняем. Итоговая цена зависит от года выпуска и состояния деталей. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kondensatory-km-ryzhie-obshhaya-gruppa-gruppa-n90-f-u-i-t-p" available="true">
+        <name>Конденсаторы КМ рыжие общая группа, группа: Н90- F- U и т.п. (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>78924.04</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34669924_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ рыжие общая группа (группа: Н90- F- U и т.п.). Покупаем дорого: 78 924,04 ₽ за кг. Каждый этап приёма показываем и объясняем. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="kondensatory-km-ryzhie-gruppy-v-m1500-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы КМ рыжие группы V- М1500, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>86014.15</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674371_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы КМ рыжие группы V- М1500 (размер: мелкий, средний, крупный). Цена сегодня: 86 014,15 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="kondensatory-km-ryzhie-gruppy-h30-d-e-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы КМ рыжие группы H30- D- E, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>97793.67</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674419_1920_q70.jpg</picture>
+        <description>Покупаем конденсаторы КМ рыжие группы H30- D- E (размер: мелкий, средний, крупный): 97 793,67 ₽ за кг. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="kondensatory-km-oranzhevye-gruppa-3v-4v-5v-6v-22n-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы КМ оранжевые группа 3В, 4В, 5В, 6В - 22n, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>97793.63</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674608_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ оранжевые группа 3В, 4В, 5В, 6В - 22n (размер: мелкий, средний, крупный). Покупаем дорого: 97 793,63 ₽ за кг. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Итоговая цена зависит от года выпуска и состояния деталей. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kondensatory-km-ryzhie-gruppy-n50-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы КМ рыжие группы Н50, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>122977.88</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674643_1920_q70.jpg</picture>
+        <description>Сдать конденсаторы КМ рыжие группы Н50 (размер: мелкий, средний, крупный) в Сибирь Голд: 122 977,88 ₽ за кг. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="kondensatory-km-ryzhie-gruppy-n50-m15-razmer-srednij-krupnyj" available="true">
+        <name>Конденсаторы КМ рыжие группы Н50 М15, размер: средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>122977.85</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674651_1920_q70.jpg</picture>
+        <description>Покупаем конденсаторы КМ рыжие группы Н50 М15 (размер: средний, крупный): 122 977,85 ₽ за кг. Итоговая цена зависит от года выпуска и состояния деталей. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="kondensatory-km-ryzhie-gruppy-n90-m68-1m0-razmer-krupnyj" available="true">
+        <name>Конденсаторы КМ рыжие группы Н90 М68- 1М0, размер: крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>114994.23</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674684_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ рыжие группы Н90 М68- 1М0 (размер: крупный) — принимаем: 114 994,23 ₽ за кг. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Взвешиваем на поверенных весах и проводим анализ при вас. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kondensatory-km-ryzhie-gruppy-n90-2m2-s-markirovkoj-goda-proizvodstva" available="true">
+        <name>Конденсаторы КМ рыжие группы Н90 2М2, С маркировкой года производства (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>142002.25</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674697_1920_q70.jpg</picture>
+        <description>Конденсаторы КМ рыжие группы Н90 2М2 (С маркировкой года производства) — принимаем: 142 002,25 ₽ за кг. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Итоговая цена зависит от года выпуска и состояния деталей. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kondensatory-km-beskorpusnye-n90-nemagnitnye-do-90-goda-posle-90-goda-p-8070146f" available="true">
+        <name>Конденсаторы КМ бескорпусные Н90, до 90 года, -после 90 года – после осмотра- Немагнитные (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>92256.08</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/40064787_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы КМ бескорпусные Н90 (до 90 года, -после 90 года – после осмотра- Немагнитные). Цена сегодня: 92 256,08 ₽ за кг. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="liniya-zaderzhki-mlz-lyuboj-nominal" available="true">
+        <name>Линия задержки МЛЗ, любой номинал</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>11.91</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674767_1920_q70.jpg</picture>
+        <description>Линия задержки МЛЗ (любой номинал) — принимаем: 11,91 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="kondensatory-km-strana-bolgariya" available="true">
+        <name>Конденсаторы КМ, страна: Болгария (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>61196.69</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674794_1920_q70.jpg</picture>
+        <description>Сдать конденсаторы КМ (страна: Болгария) в Сибирь Голд: 61 196,69 ₽ за кг. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kondensatory-keramicheskie-k10-7-razmer-melkij-srednij-krupnyj-czvet-krasnyj" available="true">
+        <name>Конденсаторы керамические К10-7, размер: мелкий, средний, крупный Цвет: красный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>1254.01</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674855_1920_q70.jpg</picture>
+        <description>Конденсаторы керамические К10-7 (размер: мелкий, средний, крупный Цвет: красный). Покупаем дорого: 1 254,01 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kondensatory-k10-17-k10-23-k10-43-k10-47-k10-48-plastmassovyj-korpus" available="true">
+        <name>Конденсаторы К10-17- К10-23- К10-43- К10-47- К10-48, пластмассовый корпус (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>31501.55</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674876_1920_q70.jpg</picture>
+        <description>Скупка: конденсаторы К10-17- К10-23- К10-43- К10-47- К10-48 (пластмассовый корпус). Цена: 31 501,55 ₽ за кг. Взвешиваем на поверенных весах и проводим анализ при вас. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kondensatory-k10-17-k10-23-k10-43-keramicheskijkorpus" available="true">
+        <name>Конденсаторы К10-17- К10-23- К10-43, керамический корпус (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>24776.42</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674937_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы К10-17- К10-23- К10-43 (керамический корпус). Цена сегодня: 24 776,42 ₽ за кг. Выплату получаете сразу. Принимаем новые и б/у детали, отсортированные или миксом. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="kondensatory-k10-23-gruppy-n30-d-razmer-srednij" available="true">
+        <name>Конденсаторы К10-23 группы Н30- D, размер: средний (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>65220.48</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674964_1920_q70.jpg</picture>
+        <description>Конденсаторы К10-23 группы Н30- D (размер: средний). Покупаем дорого: 65 220,48 ₽ за кг. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Каждый этап приёма показываем и объясняем. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kondensatory-k10-26-razmer-srednij-krupnyj" available="true">
+        <name>Конденсаторы К10-26, размер: средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>48707.04</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674972_1920_q70.jpg</picture>
+        <description>Конденсаторы К10-26 (размер: средний, крупный). Покупаем дорого: 48 707,04 ₽ за кг. Каждый этап приёма показываем и объясняем. Принимаем новые и б/у детали, отсортированные или миксом. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kondensatory-k10-28-gruppy-n30-1m0v-1m5-2m2-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы К10-28 группы Н30 1М0В- 1М5- 2М2, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>163.01</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34674983_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы К10-28 группы Н30 1М0В- 1М5- 2М2 (размер: крупный, 1,5*1,2 см). Цена сегодня: 163,01 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="kondensatory-k10-28-k10-47-obshhaya-gruppa-gruppa-n30-d-n50-n90-i-t-p-r-b39692fc" available="true">
+        <name>Конденсаторы К10-28; К10-47 общая группа группа: Н30; D; Н50; Н90 и т.п., размер: крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>42789.58</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/45663531_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы К10-28; К10-47 общая группа группа: Н30; D; Н50; Н90 и т.п. (размер: крупный). Цена сегодня: 42 789,58 ₽ за кг. Каждый этап приёма показываем и объясняем. Выплату получаете сразу. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kondensatory-k10-47-gruppy-n30-25v-50v-m33-m47-m68-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы К10-47 группы Н30 25В-50В М33- М47- М68-, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>102.58</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675066_1920_q70.jpg</picture>
+        <description>Скупка: конденсаторы К10-47 группы Н30 25В-50В М33- М47- М68- (размер: крупный, 1,5*1,2 см). Цена: 102,58 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Работаем напрямую с аффинажным заводом, без посредников. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="kondensatory-47-jd-1m0-1m5-2m2-do-93-goda-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы 47 JD 1М0- 1М5- 2М2 до 93 года, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>151.52</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675084_1920_q70.jpg</picture>
+        <description>Конденсаторы 47 JD 1М0- 1М5- 2М2 до 93 года (размер: крупный, 1,5*1,2 см). Покупаем дорого: 151,52 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kondensatory-47-jd-m33-m47-m68-do-93-goda-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы 47 JD М33- М47- М68 до 93 года, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>76.09</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675142_1920.png</picture>
+        <description>Покупаем конденсаторы 47 JD М33- М47- М68 до 93 года (размер: крупный, 1,5*1,2 см): 76,09 ₽ за шт. Каждый этап приёма показываем и объясняем. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kondensatory-k10-47-gruppy-n90-25v-50v-1m0-1m5-2m2-6m8-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы К10-47 группы Н90 25В- 50В 1М0- 1М5- 2М2 ... 6М8, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>154.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675224_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы К10-47 группы Н90 25В- 50В 1М0- 1М5- 2М2 ... 6М8 (размер: крупный, 1,5*1,2 см). Цена сегодня: 154,00 ₽ за шт. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="kondensatory-k10-47-gruppy-n90-25v-50v-m33-m47-m68-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы К10-47 группы Н90 25В- 50В М33- М47- М68, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>77.43</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675363_1920_q70.jpg</picture>
+        <description>Покупаем конденсаторы К10-47 группы Н90 25В- 50В М33- М47- М68 (размер: крупный, 1,5*1,2 см): 77,43 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Каждый этап приёма показываем и объясняем. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kondensatory-47-jf-1m0-1m5-2m2-6m8-do-93-goda-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы 47 JF 1М0- 1М5- 2М2 ... 6М8 до 93 года, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>113.22</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675450_1920_q70.jpg</picture>
+        <description>Конденсаторы 47 JF 1М0- 1М5- 2М2 ... 6М8 до 93 года (размер: крупный, 1,5*1,2 см). Покупаем дорого: 113,22 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="kondensatory-47-jf-m33-m47-m68-do-93-goda-razmer-krupnyj-1512-sm" available="true">
+        <name>Конденсаторы 47 JF М33- М47- М68 до 93 года, размер: крупный (1,5*1,2 см)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>70.06</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675494_1920_q70.jpg</picture>
+        <description>Конденсаторы 47 JF М33- М47- М68 до 93 года (размер: крупный, 1,5*1,2 см) — принимаем: 70,06 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kondensatory-k10-28-k10-47-obshhaya-gruppa-gruppa-n30-d-n50-n90-i-t-p-r-b21a8b8a" available="true">
+        <name>Конденсаторы К10-28- К10-47 общая группа Группа: Н30- D- Н50- Н90 и т.п., размер: мелкий, средний (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>33274.57</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/45663821_1920_q70.jpg</picture>
+        <description>Конденсаторы К10-28- К10-47 общая группа Группа: Н30- D- Н50- Н90 и т.п. (размер: мелкий, средний). Покупаем дорого: 33 274,57 ₽ за кг. Принимаем новые и б/у детали, отсортированные или миксом. Каждый этап приёма показываем и объясняем. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="kondensatornye-sborki-b18-lyubye" available="true">
+        <name>Конденсаторные сборки Б18, любые (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>7343.83</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675552_1920_q70.jpg</picture>
+        <description>Конденсаторные сборки Б18 (любые) — принимаем: 7 343,83 ₽ за кг. Принимаем новые и б/у детали, отсортированные или миксом. Работаем напрямую с аффинажным заводом, без посредников. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="kondensatornye-sborki-b18-11-s-lyuboj-bukvoj-b18-2" available="true">
+        <name>Конденсаторные сборки Б18-11 (с любой буквой), Б18-2 (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>27344.06</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675552_1920_q70.jpg</picture>
+        <description>Скупка: конденсаторные сборки Б18-11 (с любой буквой), Б18-2. Цена: 27 344,06 ₽ за кг. Принимаем новые и б/у детали, отсортированные или миксом. Каждый этап приёма показываем и объясняем. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kondensatory-k52-1-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы К52-1, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>43700.65</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675578_1920_q70.jpg</picture>
+        <description>Скупка: конденсаторы К52-1 (размер: мелкий, средний, крупный). Цена: 43 700,65 ₽ за кг. Выплату получаете сразу. Каждый этап приёма показываем и объясняем. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="kondensatory-tesla-analog-k52-1-lyuboj-razmer" available="true">
+        <name>Конденсаторы «Tesla» (аналог К52-1), любой размер (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>17007.14</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/39517221_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы «Tesla» (аналог К52-1) (любой размер). Цена сегодня: новые — 17 007,14 ₽, б/у — 2,79 ₽ за кг. Итоговая цена зависит от года выпуска и состояния деталей. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="kondensatory-k52-1bm-k52-1m-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы К52-1БМ- К52-1М, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>145105.25</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675585_1920_q70.jpg</picture>
+        <description>Покупаем конденсаторы К52-1БМ- К52-1М (размер: мелкий, средний, крупный): 145 105,25 ₽ за кг. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Работаем напрямую с аффинажным заводом, без посредников. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kondensatory-k52-2-razmer-melkij" available="true">
+        <name>Конденсаторы К52-2, размер: мелкий</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>43.84</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675596_1920_q70.jpg</picture>
+        <description>Сдать конденсаторы К52-2 (размер: мелкий) в Сибирь Голд: 43,84 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Работаем напрямую с аффинажным заводом, без посредников. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="kondensatory-k52-2s-razmer-melkij-chernaya-kryshka" available="true">
+        <name>Конденсаторы К52-2С, размер: мелкий Чёрная крышка</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>181.47</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675725_1920_q70.jpg</picture>
+        <description>Покупаем конденсаторы К52-2С (размер: мелкий Чёрная крышка): 181,47 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Выплату получаете сразу. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kondensatory-k52-2-k52-5-razmer-krupnyj" available="true">
+        <name>Конденсаторы К52-2- К52-5, размер: крупный</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>204.22</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675736_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы К52-2- К52-5 (размер: крупный). Цена сегодня: 204,22 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Выплату получаете сразу. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kondensatory-k52-2-razmer-krupnyj-chernaya-kryshka" available="true">
+        <name>Конденсаторы К52-2, размер: крупный Чёрная крышка</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>96.54</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675888_1920_q70.jpg</picture>
+        <description>Сдать конденсаторы К52-2 (размер: крупный Чёрная крышка) в Сибирь Голд: 96,54 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Принимаем новые и б/у детали, отсортированные или миксом. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kondensatory-k52-2-razmer-krupnyj-czvet-salatovyj" available="true">
+        <name>Конденсаторы К52-2, размер: крупный Цвет: салатовый</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>39.48</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675904_1920_q70.jpg</picture>
+        <description>Сдать конденсаторы К52-2 (размер: крупный Цвет: салатовый) в Сибирь Голд: 39,48 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Каждый этап приёма показываем и объясняем. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="kondensatory-k52-2s-k52-5c-razmer-krupnyj-chrnaya-kryshka" available="true">
+        <name>Конденсаторы К52-2С- К52-5C, размер: крупный Чёрная крышка</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>778.54</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675830_1920_q70.jpg</picture>
+        <description>Сдать конденсаторы К52-2С- К52-5C (размер: крупный Чёрная крышка) в Сибирь Голд: 778,54 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kondensatory-k52-7-razmer-krupnyj" available="true">
+        <name>Конденсаторы К52-7, размер: крупный</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>576.19</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675914_1920_q70.jpg</picture>
+        <description>Скупка: конденсаторы К52-7 (размер: крупный). Цена: 576,19 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Принимаем новые и б/у детали, отсортированные или миксом. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kondensatory-k52-9-k52-11-k52-17-k52-18-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы К52-9- К52-11- К52-17- К52-18, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>7869.74</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675927_1920_q70.jpg</picture>
+        <description>Конденсаторы К52-9- К52-11- К52-17- К52-18 (размер: мелкий, средний, крупный) — принимаем: 7 869,74 ₽ за кг. Итоговая цена зависит от года выпуска и состояния деталей. Взвешиваем на поверенных весах и проводим анализ при вас. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="kondensatory-et-etn-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденсаторы ЭТ- ЭТН, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>3680.51</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675936_1920_q70.jpg</picture>
+        <description>Конденсаторы ЭТ- ЭТН (размер: мелкий, средний, крупный) — принимаем: 3 680,51 ₽ за кг. Взвешиваем на поверенных весах и проводим анализ при вас. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kondensatory-eto-razmer-melkij" available="true">
+        <name>Конденсаторы ЭТО, размер: мелкий</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>49.23</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675945_1920_q70.jpg</picture>
+        <description>Сдать конденсаторы ЭТО (размер: мелкий) в Сибирь Голд: 49,23 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kondensatory-eto-razmer-krupnyj" available="true">
+        <name>Конденсаторы ЭТО, размер: крупный</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>228.61</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675964_1920_q70.jpg</picture>
+        <description>Конденсаторы ЭТО (размер: крупный) — принимаем: 228,61 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kondensatory-k53-1-k53-7-k53-18-razmer-krupnyj" available="true">
+        <name>Конденсаторы К53-1- К53-7- К53-18, размер: крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>2698.89</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34675986_1920_q70.jpg</picture>
+        <description>Принимаем конденсаторы К53-1- К53-7- К53-18 (размер: крупный). Цена сегодня: 2 698,89 ₽ за кг. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kondensatory-k53-1-k53-7-k53-18-razmer-melkij" available="true">
+        <name>Конденсаторы К53-1- К53-7- К53-18, размер: мелкий (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>2004.24</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34676029_1920_q70.jpg</picture>
+        <description>Конденсаторы К53-1- К53-7- К53-18 (размер: мелкий) — принимаем: 2 004,24 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="kondenastory-keramicheskie-k15-5-i-podobnye-razmer-melkij-srednij-krupnyj" available="true">
+        <name>Конденасторы керамические К15-5 и подобные, размер: мелкий, средний, крупный (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/condensatory/</url>
+        <price>1254.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sibirgold.ru/img/34676145_1920_q70.jpg</picture>
+        <description>Конденасторы керамические К15-5 и подобные (размер: мелкий, средний, крупный) — принимаем: 1 254,00 ₽ за кг. Взвешиваем на поверенных весах и проводим анализ при вас. Выплату получаете сразу. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kt-201-203-i-podobnye-zheltye-dlinnye-nogi" available="true">
+        <name>Транзисторы КТ 201- 203 и подобные, желтые длинные ноги</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>57.10</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106895_1920_q70.jpg</picture>
+        <description>Принимаем транзисторы КТ 201- 203 и подобные (желтые длинные ноги). Цена сегодня: новые — 57,10 ₽, б/у — 40,57 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kt-201-203-i-podobnye-zheltye-korotkie-nogi" available="true">
+        <name>Транзисторы КТ 201- 203 и подобные, желтые короткие ноги</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>45.39</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106899_1920_q70.jpg</picture>
+        <description>Транзисторы КТ 201- 203 и подобные (желтые короткие ноги) — принимаем: новые — 45,39 ₽, б/у — 29,76 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Выплату получаете сразу. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kt-301-306-312-316-i-podobnye-zheltye" available="true">
+        <name>Транзисторы КТ 301- 306- 312- 316 и подобные, желтые</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>66.59</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106905_1920_q70.jpg</picture>
+        <description>Принимаем транзисторы КТ 301- 306- 312- 316 и подобные (желтые). Цена сегодня: новые — 66,59 ₽, б/у — 42,75 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kt-601-603-605-608-i-podobnye-zheltye" available="true">
+        <name>Транзисторы КТ 601- 603- 605- 608 и подобные, желтые</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>146.45</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106921_1920_q70.jpg</picture>
+        <description>Сдать транзисторы КТ 601- 603- 605- 608 и подобные (желтые) в Сибирь Голд: новые — 146,45 ₽, б/у — 88,61 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Выплату получаете сразу. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="kt-602-604-i-podobnye-zheltye" available="true">
+        <name>Транзисторы КТ 602- 604 и подобные, желтые</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>181.31</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106917_1920_q70.jpg</picture>
+        <description>Транзисторы КТ 602- 604 и подобные (желтые) — принимаем: новые — 181,31 ₽, б/у — 120,37 ₽ за шт. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="kt-630-830-831-505-i-podobnye" available="true">
+        <name>Транзисторы КТ 630- 830- 831- 505 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>117.83</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106907_1920_q70.jpg</picture>
+        <description>Скупка: транзисторы КТ 630- 830- 831- 505 и подобные. Цена: новые — 117,83 ₽, б/у — 98,12 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="kt-610-613-i-podobnye-malyj-vertolet" available="true">
+        <name>Транзисторы КТ 610- 613 и подобные, малый вертолет</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>188.67</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106903_1920_q70.jpg</picture>
+        <description>Скупка: транзисторы КТ 610- 613 и подобные (малый вертолет). Цена: новые — 188,67 ₽, б/у — 160,65 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Выплату получаете сразу. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="2t866a-i-podobnye" available="true">
+        <name>Транзисторы 2Т866А и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>335.93</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106929_1920_q70.jpg</picture>
+        <description>Транзисторы 2Т866А и подобные. Покупаем дорого: новые — 335,93 ₽, б/у — 280,17 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Принимаем новые и б/у детали, отсортированные или миксом. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kt-909-i-podobnye" available="true">
+        <name>Транзисторы КТ 909 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>225.74</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106945_1920_q70.jpg</picture>
+        <description>Транзисторы КТ 909 и подобные. Покупаем дорого: новые — 225,74 ₽, б/у — 192,16 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="kt-911-i-podobnye" available="true">
+        <name>Транзисторы КТ 911 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>321.91</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106913_1920_q70.jpg</picture>
+        <description>Покупаем транзисторы КТ 911 и подобные: новые — 321,91 ₽, б/у — 241,95 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kt-920-922-i-podobnye-bolshoj-vertolet" available="true">
+        <name>Транзисторы КТ 920- 922 и подобные, большой вертолет</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>337.36</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106923_1920_q70.jpg</picture>
+        <description>Скупка: транзисторы КТ 920- 922 и подобные (большой вертолет). Цена: новые — 337,36 ₽, б/у — 236,81 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Работаем напрямую с аффинажным заводом, без посредников. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="kt-930-931-958-i-podobnye" available="true">
+        <name>Транзисторы КТ 930- 931- 958 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>279.88</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106943_1920_q70.jpg</picture>
+        <description>Транзисторы КТ 930- 931- 958 и подобные — принимаем: новые — 279,88 ₽, б/у — 238,17 ₽ за шт. Каждый этап приёма показываем и объясняем. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kt-904-907-914-i-podobnye-zheltyj-bolt" available="true">
+        <name>Транзисторы КТ 904- 907- 914 и подобные, желтый болт</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>220.48</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106915_1920_q70.jpg</picture>
+        <description>Принимаем транзисторы КТ 904- 907- 914 и подобные (желтый болт). Цена сегодня: новые — 220,48 ₽, б/у — 185,54 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="kt957-2t957-i-podobnye-krupnyj-vertolet-belyj" available="true">
+        <name>Транзисторы КТ957, 2Т957 и подобные, крупный вертолет белый</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>151.11</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106931_1920_q70.jpg</picture>
+        <description>Сдать транзисторы КТ957, 2Т957 и подобные (крупный вертолет белый) в Сибирь Голд: 151,11 ₽ за шт. Выплату получаете сразу. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="2t-980-a-krupnyj-vertolet-posle-1983-g-zheltyj" available="true">
+        <name>Транзисторы 2Т 980 А, крупный вертолет после 1983 г. желтый</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>302.93</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106947_1920_q70.jpg</picture>
+        <description>Транзисторы 2Т 980 А (крупный вертолет после 1983 г. желтый) — принимаем: 302,93 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kps-104-i-podobnye" available="true">
+        <name>Транзисторы КПС 104 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>99.49</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106927_1920_q70.jpg</picture>
+        <description>Транзисторы КПС 104 и подобные. Покупаем дорого: новые — 99,49 ₽, б/у — 84,89 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Взвешиваем на поверенных весах и проводим анализ при вас. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="2t-325-i-podobnye" available="true">
+        <name>Транзисторы 2Т 325 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>99.21</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106919_1920_q70.jpg</picture>
+        <description>Принимаем транзисторы 2Т 325 и подобные. Цена сегодня: новые — 99,21 ₽, б/у — 84,61 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Выплату получаете сразу. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kt-970a" available="true">
+        <name>Транзисторы КТ 970А</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>261.33</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106933_1920_q70.jpg</picture>
+        <description>Транзисторы КТ 970А — принимаем: новые — 261,33 ₽, б/у — 248,36 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Выплату получаете сразу. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="2p602a" available="true">
+        <name>Транзисторы 2П602А</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>118.04</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106893_1920_q70.jpg</picture>
+        <description>Транзисторы 2П602А. Покупаем дорого: новые — 118,04 ₽, б/у — 106,46 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="kt-201-203-i-podobnye-belye" available="true">
+        <name>Транзисторы КТ 201- 203 и подобные, белые</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>26.67</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106897_1920_q70.jpg</picture>
+        <description>Транзисторы КТ 201- 203 и подобные (белые) — принимаем: 26,67 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="kt-301-306-312-316-i-podobnye-belye" available="true">
+        <name>Транзисторы КТ 301- 306- 312- 316 и подобные, белые</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>36.78</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106901_1920_q70.jpg</picture>
+        <description>Принимаем транзисторы КТ 301- 306- 312- 316 и подобные (белые). Цена сегодня: 36,78 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Итоговая цена зависит от года выпуска и состояния деталей. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kt-601-603-605-608-i-podobnye-belye" available="true">
+        <name>Транзисторы КТ 601- 603- 605- 608 и подобные, белые</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>67.95</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106909_1920_q70.jpg</picture>
+        <description>Принимаем транзисторы КТ 601- 603- 605- 608 и подобные (белые). Цена сегодня: 67,95 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Итоговая цена зависит от года выпуска и состояния деталей. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="kt-602-604-i-podobnye-belye" available="true">
+        <name>Транзисторы КТ 602- 604 и подобные, белые</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>94.61</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106939_1920_q70.jpg</picture>
+        <description>Транзисторы КТ 602- 604 и подобные (белые) — принимаем: 94,61 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Итоговая цена зависит от года выпуска и состояния деталей. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kt-908-803-808-809-po-1986-god" available="true">
+        <name>Транзисторы КТ 908- 803- 808- 809, по 1986 год</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>107.83</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106953_1920_q70.jpg</picture>
+        <description>Сдать транзисторы КТ 908- 803- 808- 809 (по 1986 год) в Сибирь Голд: 107,83 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Принимаем новые и б/у детали, отсортированные или миксом. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kt-814-817-plastmassovyj-korpus-razobrannyj" available="true">
+        <name>Транзисторы КТ 814-817, пластмассовый корпус разобранный</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>23.57</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106911_1920_q70.jpg</picture>
+        <description>Покупаем транзисторы КТ 814-817 (пластмассовый корпус разобранный): 23,57 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="kt-315-i-podobnye-do-1990-goda-vnutri-zheltye-kontakty" available="true">
+        <name>Транзисторы КТ 315 и подобные до 1990 года (внутри желтые контакты) (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>2571.92</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106951_1920_q70.jpg</picture>
+        <description>Сдать транзисторы КТ 315 и подобные до 1990 года (внутри желтые контакты) в Сибирь Голд: 2 571,92 ₽ за кг. Выплату получаете сразу. Каждый этап приёма показываем и объясняем. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="kt-209-i-podobnye-vnutri-zheltaya-podlozhka" available="true">
+        <name>Транзисторы КТ 209 и подобные, внутри желтая подложка (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>3396.44</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106957_1920_q70.jpg</picture>
+        <description>Принимаем транзисторы КТ 209 и подобные (внутри желтая подложка). Цена сегодня: 3 396,44 ₽ за кг. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="kt912-kt944-kt947-i-podobnye" available="true">
+        <name>Транзисторы КТ912; КТ944, КТ947 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>281.99</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106937_1920_q70.jpg</picture>
+        <description>Покупаем транзисторы КТ912; КТ944, КТ947 и подобные: 281,99 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Работаем напрямую с аффинажным заводом, без посредников. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="kt-926-a-2t-935-a" available="true">
+        <name>Транзисторы КТ 926 А; 2Т 935 А</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>117.71</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106941_1920_q70.jpg</picture>
+        <description>Покупаем транзисторы КТ 926 А; 2Т 935 А: 117,71 ₽ за шт. Каждый этап приёма показываем и объясняем. Принимаем новые и б/у детали, отсортированные или миксом. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="tranzistor-1t311g" available="true">
+        <name>Транзистор 1Т311Г</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>35.15</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106935_1920_q70.jpg</picture>
+        <description>Транзистор 1Т311Г — принимаем: 35,15 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Взвешиваем на поверенных весах и проводим анализ при вас. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="tranzistor-1t311d" available="true">
+        <name>Транзистор 1Т311Д</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>34.85</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44107321_1920_q70.jpg</picture>
+        <description>Покупаем транзистор 1Т311Д: 34,85 ₽ за шт. Выплату получаете сразу. Итоговая цена зависит от года выпуска и состояния деталей. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="tranzistory-importnye" available="true">
+        <name>Транзисторы импортные (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>24173.16</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106959_1920_q70.jpg</picture>
+        <description>Скупка: транзисторы импортные. Цена: 24 173,16 ₽ за кг. Принимаем новые и б/у детали, отсортированные или миксом. Работаем напрямую с аффинажным заводом, без посредников. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="m45304-s-zheltymi-usikami" available="true">
+        <name>Транзисторы М45304 с желтыми усиками</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/tranzistory/</url>
+        <price>318.26</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sibirgold.ru/img/44106925_1920_q70.jpg</picture>
+        <description>Скупка: транзисторы М45304 с желтыми усиками. Цена: новые — 318,26 ₽, б/у — 272,55 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="130133-i-podobnye-14-nog-0-podlozhek" available="true">
+        <name>Микросхемы 130,133 и подобные, 14 ног 0 подложек</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>50.90</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/19839679_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 130,133 и подобные (14 ног 0 подложек). Цена сегодня: новые — 50,90 ₽, б/у — 42,63 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="130133-i-podobnye-14-nog-1-podlozhka" available="true">
+        <name>Микросхемы 130,133 и подобные, 14 ног 1 подложка</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>75.91</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681339_1920_q70.jpg</picture>
+        <description>Микросхемы 130,133 и подобные (14 ног 1 подложка) — принимаем: новые — 75,91 ₽, б/у — 60,15 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="130133-i-podobnye-14-nog-2-podlozhki" available="true">
+        <name>Микросхемы 130,133 и подобные, 14 ног 2 подложки</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>153.90</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681341_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы 130,133 и подобные (14 ног 2 подложки). Цена: новые — 153,90 ₽, б/у — 114,21 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="130133-i-podobnye-16-nog-0-podlozhek" available="true">
+        <name>Микросхемы 130,133 и подобные, 16 ног 0 подложек</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>107.59</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681343_1920_q70.jpg</picture>
+        <description>Микросхемы 130,133 и подобные (16 ног 0 подложек) — принимаем: новые — 107,59 ₽, б/у — 81,16 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Каждый этап приёма показываем и объясняем. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="130133-i-podobnye-16-nog-1-podlozhka-ploskaya" available="true">
+        <name>Микросхемы 130,133 и подобные, 16 ног 1 подложка (плоская)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>160.77</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681353_1920_q70.jpg</picture>
+        <description>Микросхемы 130,133 и подобные (16 ног 1 подложка, плоская) — принимаем: новые — 160,77 ₽, б/у — 121,12 ₽ за шт. Каждый этап приёма показываем и объясняем. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="130133-i-podobnye-16-nog-1-podlozhka-vypuklaya" available="true">
+        <name>Микросхемы 130,133 и подобные, 16 ног 1 подложка (выпуклая)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>86.98</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681354_1920_q70.jpg</picture>
+        <description>Микросхемы 130,133 и подобные (16 ног 1 подложка, выпуклая). Покупаем дорого: новые — 86,98 ₽, б/у — 69,41 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="134-im4-i-podobnye-16-nog-1-podlozhka-vypuklaya" available="true">
+        <name>Микросхемы 134 ИМ4 и подобные, 16 ног 1 подложка (выпуклая)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>81.63</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681354_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы 134 ИМ4 и подобные (16 ног 1 подложка, выпуклая). Цена: новые — 81,63 ₽, б/у — 73,65 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Принимаем новые и б/у детали, отсортированные или миксом. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="133-id3-556-rt7-1-i-podobnye-24-nogi-1-podlozhka" available="true">
+        <name>Микросхемы 133 ИД3; 556 РТ7-1 и подобные, 24 ноги 1 подложка</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>232.70</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681361_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 133 ИД3; 556 РТ7-1 и подобные (24 ноги 1 подложка). Цена сегодня: новые — 232,70 ₽, б/у — 182,85 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Работаем напрямую с аффинажным заводом, без посредников. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="140-i-podobnye-12-nog" available="true">
+        <name>Микросхемы 140 и подобные, 12 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>198.27</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681363_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 140 и подобные (12 ног). Цена сегодня: новые — 198,27 ₽, б/у — 104,04 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="140-i-podobnye-8-nog" available="true">
+        <name>Микросхемы 140 и подобные, 8 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>168.18</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681365_1920_q70.jpg</picture>
+        <description>Микросхемы 140 и подобные (8 ног). Покупаем дорого: новые — 168,18 ₽, б/у — 104,05 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Принимаем новые и б/у детали, отсортированные или миксом. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="142-en-12-nd1-5" available="true">
+        <name>Микросхемы 142 ЕН 1,2 НД1-5</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>115.10</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681368_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 142 ЕН 1,2 НД1-5. Цена сегодня: новые — 115,10 ₽, б/у — 86,78 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="142-en-3589" available="true">
+        <name>Микросхемы 142 ЕН 3,5,8,9</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>183.16</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681371_1920_q70.jpg</picture>
+        <description>Микросхемы 142 ЕН 3,5,8,9. Покупаем дорого: новые — 183,16 ₽, б/у — 137,86 ₽ за шт. Каждый этап приёма показываем и объясняем. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="537ru3b" available="true">
+        <name>Микросхемы 537РУ3Б</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>78.09</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681375_1920_q70.jpg</picture>
+        <description>Сдать микросхемы 537РУ3Б в Сибирь Голд: новые — 78,09 ₽, б/у — 59,11 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Итоговая цена зависит от года выпуска и состояния деталей. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="550up1-i-podobnye-16-nog-zheltyj-niz" available="true">
+        <name>Микросхемы 550УП1 и подобные, 16 ног желтый низ</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>132.48</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681378_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 550УП1 и подобные (16 ног желтый низ). Цена сегодня: новые — 132,48 ₽, б/у — 99,90 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="556-rt-5-i-podobnye-24-nogi-0-podlozhek" available="true">
+        <name>Микросхемы 556 РТ 5 и подобные, 24 ноги 0 подложек</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>145.63</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681390_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы 556 РТ 5 и подобные (24 ноги 0 подложек): новые — 145,63 ₽, б/у — 109,77 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Выплату получаете сразу. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="564-i-podobnye-14-nog-torecz" available="true">
+        <name>Микросхемы 564 и подобные, 14 ног (торец)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>107.78</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681394_1920_q70.jpg</picture>
+        <description>Микросхемы 564 и подобные (14 ног, торец). Покупаем дорого: новые — 107,78 ₽, б/у — 81,35 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Каждый этап приёма показываем и объясняем. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="564-i-podobnye-14-nog-toreczs-1990-goda" available="true">
+        <name>Микросхемы 564 и подобные, 14 ног (торец) с 1990 года</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>65.56</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681395_1920_q70.jpg</picture>
+        <description>Сдать микросхемы 564 и подобные (14 ног, торец с 1990 года) в Сибирь Голд: новые — 65,56 ₽, б/у — 52,19 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="565-ru-3-keram-korpus" available="true">
+        <name>Микросхемы 565 РУ 3, керам. корпус</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>123.41</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681398_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы 565 РУ 3 (керам. корпус). Цена: новые — 123,41 ₽, б/у — 105,25 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Принимаем новые и б/у детали, отсортированные или миксом. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="580gf24-i-podobnye-16-nog" available="true">
+        <name>Микросхемы 580гф24 и подобные, 16 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>124.38</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681404_1920_q70.jpg</picture>
+        <description>Микросхемы 580гф24 и подобные (16 ног) — принимаем: новые — 124,38 ₽, б/у — 99,94 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="588vs2b" available="true">
+        <name>Микросхемы 588ВС2Б</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>283.54</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681430_1920_q70.webp</picture>
+        <description>Покупаем микросхемы 588ВС2Б: новые — 283,54 ₽, б/у — 227,23 ₽ за шт. Выплату получаете сразу. Работаем напрямую с аффинажным заводом, без посредников. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="aoty-aody" available="true">
+        <name>Микросхемы АОТы, АОДы</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>106.96</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681463_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы АОТы, АОДы. Цена: новые — 106,96 ₽, б/у — 83,85 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="k1zhg" available="true">
+        <name>Микросхемы К1ЖГ</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>203.80</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681464_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы К1ЖГ: новые — 203,80 ₽, б/у — 153,39 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="k142eh5b" available="true">
+        <name>Микросхемы K142EH5B</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>156.64</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681470_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы K142EH5B. Цена: новые — 156,64 ₽, б/у — 112,52 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="mikroshemy-importnye" available="true">
+        <name>Микросхемы импортные (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>26172.66</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681510_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы импортные. Цена сегодня: 26 172,66 ₽ за кг. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="1801-i-podobnye-48-nog" available="true">
+        <name>Микросхемы 1801 и подобные, 48 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>303.88</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681517_1920_q70.jpg</picture>
+        <description>Микросхемы 1801 и подобные (48 ног). Покупаем дорого: новые — 303,88 ₽, б/у — 228,36 ₽ за шт. Выплату получаете сразу. Итоговая цена зависит от года выпуска и состояния деталей. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="1801-i-podobnye-68-nog" available="true">
+        <name>Микросхемы 1801 и подобные, 68 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>402.05</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681519_1920_q70.jpg</picture>
+        <description>Микросхемы 1801 и подобные (68 ног) — принимаем: новые — 402,05 ₽, б/у — 301,99 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="217-nt" available="true">
+        <name>Микросхемы 217 НТ</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>84.89</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681522_1920_q70.jpg</picture>
+        <description>Сдать микросхемы 217 НТ в Сибирь Голд: 84,89 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Итоговая цена зависит от года выпуска и состояния деталей. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="2lp211" available="true">
+        <name>Микросхемы 2ЛП211</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>282.68</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/40064970_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 2ЛП211. Цена сегодня: новые — 282,68 ₽, б/у — 248,02 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="218-i-podobnye-zalitaya-podlozhka" available="true">
+        <name>Микросхемы 218 и подобные, залитая подложка</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>183.21</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681530_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы 218 и подобные (залитая подложка): новые — 183,21 ₽, б/у — 137,89 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="286-ep3" available="true">
+        <name>Микросхемы 286 ЕП3</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>107.76</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681534_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 286 ЕП3. Цена сегодня: новые — 107,76 ₽, б/у — 81,35 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Взвешиваем на поверенных весах и проводим анализ при вас. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="435uv" available="true">
+        <name>Микросхемы 435УВ</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>39.73</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681536_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы 435УВ. Цена сегодня: новые — 39,73 ₽, б/у — 30,28 ₽ за шт. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="565ru-i-podobnye-22-nogi" available="true">
+        <name>Микросхемы 565РУ и подобные, 22 ноги</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>146.98</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681544_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы 565РУ и подобные (22 ноги): новые — 146,98 ₽, б/у — 132,46 ₽ за шт. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="565ru3-i-podobnye-16-nog-bez-podlozhek" available="true">
+        <name>Микросхемы 565РУ3 и подобные, 16 ног без подложек</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>125.58</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681398_1920_q70.jpg</picture>
+        <description>Сдать микросхемы 565РУ3 и подобные (16 ног без подложек) в Сибирь Голд: новые — 125,58 ₽, б/у — 119,39 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="580-i-podobnye-40-nog" available="true">
+        <name>Микросхемы 580 и подобные, 40 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>280.10</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681549_1920_q70.jpg</picture>
+        <description>Микросхемы 580 и подобные (40 ног) — принимаем: новые — 280,10 ₽, б/у — 266,19 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="580va86-i-podobnye-20-nog" available="true">
+        <name>Микросхемы 580ва86 и подобные, 20 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>134.15</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681551_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы 580ва86 и подобные (20 ног): 134,15 ₽ за шт. Выплату получаете сразу. Каждый этап приёма показываем и объясняем. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="vdm-za-2-sekczii-8-nog" available="true">
+        <name>Микросхемы ВДМ за 2 секции, 8 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>36.35</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681558_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы ВДМ за 2 секции (8 ног). Цена: новые — 36,35 ₽, б/у — 27,78 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="k-155-170-172-i-podobnye-plastmass-korpus" available="true">
+        <name>Микросхемы К 155, 170, 172 и подобные, пластмасс.корпус (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>9370.83</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681567_1920_q70.jpg</picture>
+        <description>Микросхемы К 155, 170, 172 и подобные (пластмасс.корпус) — принимаем: новые — 9 370,83 ₽, б/у — 8 983,52 ₽ за кг. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Выплату получаете сразу. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="k-573-rf-5-i-podobnyekorichnevyj-korpus" available="true">
+        <name>Микросхемы К 573 РФ 5 и подобные, коричневый корпус</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>41.43</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/9614585_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы К 573 РФ 5 и подобные (коричневый корпус): новые — 41,43 ₽, б/у — 39,69 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="k-573-rf5-i-podobnye-belyj-korpus" available="true">
+        <name>Микросхемы К 573 РФ5 и подобные, белый корпус</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>228.38</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/9614592_1920_q70.jpg</picture>
+        <description>Принимаем микросхемы К 573 РФ5 и подобные (белый корпус). Цена сегодня: новые — 228,38 ₽, б/у — 171,73 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="k519re" available="true">
+        <name>Микросхемы К519РЕ</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>152.90</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681659_1920_q70.jpg</picture>
+        <description>Микросхемы К519РЕ — принимаем: новые — 152,90 ₽, б/у — 115,13 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Выплату получаете сразу. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="k565-ru-12-keram-korpus" available="true">
+        <name>Микросхемы К565 РУ 1,2, керам. корпус</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>136.06</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681665_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы К565 РУ 1,2 (керам. корпус). Цена: новые — 136,06 ₽, б/у — 116,13 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Выплату получаете сразу. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="km1816-40-nog-s-zerkalom" available="true">
+        <name>Микросхемы КМ1816, 40 ног, с зеркалом</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>287.20</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681670_1920_q70.jpg</picture>
+        <description>Микросхемы КМ1816 (40 ног, с зеркалом). Покупаем дорого: новые — 287,20 ₽, б/у — 230,17 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="km1816ve35-i-podobnye-40-nog" available="true">
+        <name>Микросхемы КМ1816ве35 и подобные, 40 ног</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>303.94</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681697_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы КМ1816ве35 и подобные (40 ног): новые — 303,94 ₽, б/у — 228,42 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Итоговая цена зависит от года выпуска и состояния деталей. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="kts-613-zheltoe-dno" available="true">
+        <name>Микросхемы КТС 613, желтое дно</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>470.68</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681702_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы КТС 613 (желтое дно). Цена: новые — 470,68 ₽, б/у — 376,97 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Взвешиваем на поверенных весах и проводим анализ при вас. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="otechestvennye-chipovye-mikroshemy-v-plast-korpuse-lyubyh-nominalov-na-92466492" available="true">
+        <name>Отечественные чиповые микросхемы в пласт.корпусе, любых номиналов на изломе белая подложка (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>1589.77</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/34681721_1920_q70.jpg</picture>
+        <description>Покупаем отечественные чиповые микросхемы в пласт.корпусе (любых номиналов на изломе белая подложка): новые — 1 589,77 ₽, б/у — 632,89 ₽ за кг. Итоговая цена зависит от года выпуска и состояния деталей. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="252pa-i-podobnye-zheltye-nogi" available="true">
+        <name>Микросхемы 252ПА и подобные, желтые ноги</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>68.62</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/40065209_1920_q70.jpg</picture>
+        <description>Скупка: микросхемы 252ПА и подобные (желтые ноги). Цена: новые — 68,62 ₽, б/у — 58,21 ₽ за шт. Каждый этап приёма показываем и объясняем. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="277kt1-i-podobnye-zhltye-nogi-zhltoe-dno" available="true">
+        <name>Микросхемы 277КТ1 и подобные, желтые ноги, желтое дно</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>304.97</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/40064987_1920_q70.jpg</picture>
+        <description>Покупаем микросхемы 277КТ1 и подобные (желтые ноги, желтое дно): новые — 304,97 ₽, б/у — 261,13 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="1200czl1-i-podobnye-indikatory" available="true">
+        <name>Микросхемы 1200ЦЛ1 и подобные индикаторы</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>142.53</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/40065127_1920_q70.jpg</picture>
+        <description>Сдать микросхемы 1200ЦЛ1 и подобные индикаторы в Сибирь Голд: новые — 142,53 ₽, б/у — 121,68 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="1802vr5-i-podobnye" available="true">
+        <name>Микросхемы 1802ВР5 и подобные</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>223.48</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/40065158_1920_q70.jpg</picture>
+        <description>Сдать микросхемы 1802ВР5 и подобные в Сибирь Голд: новые — 223,48 ₽, б/у — 191,13 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="a1146g-i-podobnye-indikatory" available="true">
+        <name>Микросхемы А1146Г и подобные индикаторы</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>135.11</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/40065176_1920_q70.jpg</picture>
+        <description>Микросхемы А1146Г и подобные индикаторы. Покупаем дорого: новые — 135,11 ₽, б/у — 115,30 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="k1108pa1-24-nogi" available="true">
+        <name>Микросхемы К1108ПА1, 24 ноги</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/microshemi/</url>
+        <price>211.09</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sibirgold.ru/img/40065192_1920_q70.jpg</picture>
+        <description>Микросхемы К1108ПА1 (24 ноги). Покупаем дорого: новые — 211,09 ₽, б/у — 200,27 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="rele-res6-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС6 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.37</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721496_1920_q70.jpg</picture>
+        <description>Скупка: реле РЭС6 общая группа (год: любой. Паспорт: любой). Цена: 1 213,37 ₽ за кг. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="rele-res7-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС7, год: любой. Паспорт: любой</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1556.03</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721497_1920_q70.jpg</picture>
+        <description>Покупаем реле РЭС7 (год: любой. Паспорт: любой): 1 556,03 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="rele-res8-god-do-12-66-pasport-050-051-052" available="true">
+        <name>Реле РЭС8, год: до 12.66. Паспорт: 050, 051, 052</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1343.45</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721498_1920_q70.jpg</picture>
+        <description>Принимаем реле РЭС8 (год: до 12.66. Паспорт: 050, 051, 052). Цена сегодня: 1 343,45 ₽ за шт. Выплату получаете сразу. Принимаем новые и б/у детали, отсортированные или миксом. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="rele-res8-god-do-12-71-pasport-050-051-052" available="true">
+        <name>Реле РЭС8, год: до 12.71. Паспорт: 050, 051, 052</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1021.63</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721498_1920_q70.jpg</picture>
+        <description>Покупаем реле РЭС8 (год: до 12.71. Паспорт: 050, 051, 052): 1 021,63 ₽ за шт. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="rele-res8-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС8 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.14</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721498_1920_q70.jpg</picture>
+        <description>Реле РЭС8 общая группа (год: любой. Паспорт: любой). Покупаем дорого: 1 213,14 ₽ за кг. Итоговая цена зависит от года выпуска и состояния деталей. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="rele-res9-god-do-82-pasport-201-202-207-208" available="true">
+        <name>Реле РЭС9, год: до 82. Паспорт: 201, 202, 207, 208</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>302.13</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721501_1920_q70.jpg</picture>
+        <description>Реле РЭС9 (год: до 82. Паспорт: 201, 202, 207, 208) — принимаем: 302,13 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Взвешиваем на поверенных весах и проводим анализ при вас. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="rele-res9-god-do-82-pasport-213-215-218" available="true">
+        <name>Реле РЭС9, год: до 82. Паспорт: 213, 215-218</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>985.10</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721501_1920_q70.jpg</picture>
+        <description>Сдать реле РЭС9 (год: до 82. Паспорт: 213, 215-218) в Сибирь Голд: 985,10 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Принимаем новые и б/у детали, отсортированные или миксом. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="rele-res9-god-s-82-po-07-85-pasport-01-02-06" available="true">
+        <name>Реле РЭС9, год: с 82 по 07.85. Паспорт: 01, 02, 06</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>302.02</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721501_1920_q70.jpg</picture>
+        <description>Реле РЭС9 (год: с 82 по 07.85. Паспорт: 01, 02, 06). Покупаем дорого: 302,02 ₽ за шт. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="rele-res9-god-s-82-do-90-pasport-09-11-14" available="true">
+        <name>Реле РЭС9, год: с 82 до 90. Паспорт: 09, 11-14</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>984.76</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721501_1920_q70.jpg</picture>
+        <description>Принимаем реле РЭС9 (год: с 82 до 90. Паспорт: 09, 11-14). Цена сегодня: 984,76 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="res-9-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС 9 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.87</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721501_1920_q70.jpg</picture>
+        <description>Реле РЭС 9 общая группа (год: любой. Паспорт: любой). Покупаем дорого: 1 212,87 ₽ за кг. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Каждый этап приёма показываем и объясняем. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="rele-res10-polovinka-god-do-82-pasport-300-305-308" available="true">
+        <name>Реле РЭС10 половинка, год: до 82. Паспорт: 300, 305, 308</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>74.29</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721531_1920_q70.jpg</picture>
+        <description>Реле РЭС10 половинка (год: до 82. Паспорт: 300, 305, 308) — принимаем: 74,29 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Выплату получаете сразу. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="rele-res10-polovinka-god-do-82-pasport-311-316" available="true">
+        <name>Реле РЭС10 половинка, год: до 82. Паспорт: 311, 316</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>249.99</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721531_1920_q70.jpg</picture>
+        <description>Покупаем реле РЭС10 половинка (год: до 82. Паспорт: 311, 316): 249,99 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="rele-res10-polovinka-god-s-82-do-11-83-pasport-01-06-07-031-01-031-06-031-07" available="true">
+        <name>Реле РЭС10 половинка, год: с 82 до 11.83. Паспорт: 01, 06, 07, 031-01, 031-06, 031-07</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>76.39</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721531_1920_q70.jpg</picture>
+        <description>Принимаем реле РЭС10 половинка (год: с 82 до 11.83. Паспорт: 01, 06, 07, 031-01, 031-06, 031-07). Цена сегодня: 76,39 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Выплату получаете сразу. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="rele-res10-god-do-82-pasport-301-304" available="true">
+        <name>Реле РЭС10, год: до 82. Паспорт: 301-304</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>123.81</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Реле РЭС10 (год: до 82. Паспорт: 301-304) — принимаем: 123,81 ₽ за шт. Выплату получаете сразу. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="rele-res10-god-s-82-do-12-83-pasport-031-02-031-03-031-04-031-05" available="true">
+        <name>Реле РЭС10, год: с 82 до 12.83. Паспорт: 031-02, 031-03, 031-04, 031-05</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>75.15</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Реле РЭС10 (год: с 82 до 12.83. Паспорт: 031-02, 031-03, 031-04, 031-05) — принимаем: 75,15 ₽ за шт. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="rele-res10-god-do-82-pasport-312-315" available="true">
+        <name>Реле РЭС10, год: до 82. Паспорт: 312-315</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>497.96</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Принимаем реле РЭС10 (год: до 82. Паспорт: 312-315). Цена сегодня: 497,96 ₽ за шт. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="rele-res10-god-s-82-do-90-pasport-031-09-031-10-031-11-031-12" available="true">
+        <name>Реле РЭС10, год: с 82 до 90. Паспорт: 031-09, 031-10, 031-11, 031-12</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>497.41</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Скупка: реле РЭС10 (год: с 82 до 90. Паспорт: 031-09, 031-10, 031-11, 031-12). Цена: 497,41 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-res10-god-do-82-pasport-320" available="true">
+        <name>Реле РЭС10, год: до 82. Паспорт: 320</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>497.18</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Реле РЭС10 (год: до 82. Паспорт: 320) — принимаем: 497,18 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="rele-res10-god-s-82-do-90-pasport-050-02" available="true">
+        <name>Реле РЭС10, год: с 82 до 90. Паспорт: 050-02</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>497.36</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Реле РЭС10 (год: с 82 до 90. Паспорт: 050-02) — принимаем: 497,36 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-res10-god-do-82-pasport-319" available="true">
+        <name>Реле РЭС10, год: до 82. Паспорт: 319</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>122.66</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Сдать реле РЭС10 (год: до 82. Паспорт: 319) в Сибирь Голд: 122,66 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="rele-res10-god-s-82-do-12-82-pasport-050-01" available="true">
+        <name>Реле РЭС10, год: с 82 до 12.82. Паспорт: 050-01</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>122.39</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Сдать реле РЭС10 (год: с 82 до 12.82. Паспорт: 050-01) в Сибирь Голд: 122,39 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="rele-res10-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС10 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.97</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721532_1920_q70.jpg</picture>
+        <description>Принимаем реле РЭС10 общая группа (год: любой. Паспорт: любой). Цена сегодня: 1 212,97 ₽ за кг. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Выплату получаете сразу. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="rele-res15-god-do-73-pasport-001-007" available="true">
+        <name>Реле РЭС15, год: до 73. Паспорт: 001-007</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>52.26</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721533_1920_q70.jpg</picture>
+        <description>Реле РЭС15 (год: до 73. Паспорт: 001-007) — принимаем: 52,26 ₽ за шт. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="rele-res15-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС15 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.18</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721533_1920_q70.jpg</picture>
+        <description>Покупаем реле РЭС15 общая группа (год: любой. Паспорт: любой): 1 213,18 ₽ за кг. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-res22-god-do-74-pasport-200-299" available="true">
+        <name>Реле РЭС22, год: до 74. Паспорт: 200-299</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>2591.01</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721535_1920_q70.jpg</picture>
+        <description>Реле РЭС22 (год: до 74. Паспорт: 200-299). Покупаем дорого: 2 591,01 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Работаем напрямую с аффинажным заводом, без посредников. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="rele-res22-god-do-82-pasport-200-299" available="true">
+        <name>Реле РЭС22, год: до 82. Паспорт: 200-299</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>2590.84</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721535_1920_q70.jpg</picture>
+        <description>Покупаем реле РЭС22 (год: до 82. Паспорт: 200-299): 2 590,84 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Выплату получаете сразу. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="rele-res22-god-do-90-pasport-09-13" available="true">
+        <name>Реле РЭС22, год: до 90. Паспорт: 09-13</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1292.52</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721535_1920_q70.jpg</picture>
+        <description>Скупка: реле РЭС22 (год: до 90. Паспорт: 09-13). Цена: 1 292,52 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="rele-res22-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС22 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.19</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721535_1920_q70.jpg</picture>
+        <description>Реле РЭС22 общая группа (год: любой. Паспорт: любой) — принимаем: 1 213,19 ₽ за кг. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="rele-res32-god-do-82-pasport-354-355" available="true">
+        <name>Реле РЭС32, год: до 82. Паспорт: 354, 355</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>2218.50</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721536_1920_q70.jpg</picture>
+        <description>Принимаем реле РЭС32 (год: до 82. Паспорт: 354, 355). Цена сегодня: 2 218,50 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Выплату получаете сразу. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="rele-res32-god-do-90-pasport-06-07" available="true">
+        <name>Реле РЭС32, год: до 90. Паспорт: 06, 07</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>829.53</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721536_1920_q70.jpg</picture>
+        <description>Реле РЭС32 (год: до 90. Паспорт: 06, 07). Покупаем дорого: 829,53 ₽ за шт. Выплату получаете сразу. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-res32-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС32 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.98</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721536_1920_q70.jpg</picture>
+        <description>Реле РЭС32 общая группа (год: любой. Паспорт: любой) — принимаем: 1 212,98 ₽ за кг. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-res34-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС34 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.05</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721538_1920_q70.jpg</picture>
+        <description>Реле РЭС34 общая группа (год: любой. Паспорт: любой). Покупаем дорого: 1 213,05 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Взвешиваем на поверенных весах и проводим анализ при вас. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="rele-res47-obshhaya-gruppa-pasport-lyuboj-god-lyuboj" available="true">
+        <name>Реле РЭС47 общая группа, паспорт: любой. Год: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.81</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721636_1920_q70.jpg</picture>
+        <description>Принимаем реле РЭС47 общая группа (паспорт: любой. Год: любой). Цена сегодня: 1 212,81 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-res48-god-do-92-pasport-201-207" available="true">
+        <name>Реле РЭС48, год: до 92. Паспорт: 201-207</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>86.63</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721540_1920_q70.jpg</picture>
+        <description>Реле РЭС48 (год: до 92. Паспорт: 201-207) — принимаем: 86,63 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Итоговая цена зависит от года выпуска и состояния деталей. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="rele-res48-god-do-12-90-pasport-213-218" available="true">
+        <name>Реле РЭС48, год: до 12.90. Паспорт: 213-218</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>262.43</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721540_1920_q70.jpg</picture>
+        <description>Сдать реле РЭС48 (год: до 12.90. Паспорт: 213-218) в Сибирь Голд: 262,43 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Принимаем новые и б/у детали, отсортированные или миксом. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="rele-res48-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС48 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.10</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721540_1920_q70.jpg</picture>
+        <description>Реле РЭС48 общая группа (год: любой. Паспорт: любой) — принимаем: 1 213,10 ₽ за кг. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="rele-res49-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС49 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.87</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721541_1920_q70.jpg</picture>
+        <description>Скупка: реле РЭС49 общая группа (год: любой. Паспорт: любой). Цена: 1 212,87 ₽ за кг. Каждый этап приёма показываем и объясняем. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="rele-res54-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС54 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.20</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721544_1920_q70.jpg</picture>
+        <description>Реле РЭС54 общая группа (год: любой. Паспорт: любой) — принимаем: 1 213,20 ₽ за кг. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Итоговая цена зависит от года выпуска и состояния деталей. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="rele-res60-obshhaya-gruppa-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РЭС60 общая группа, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1213.18</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721546_1920_q70.jpg</picture>
+        <description>Реле РЭС60 общая группа (год: любой. Паспорт: любой). Покупаем дорого: 1 213,18 ₽ за кг. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Итоговая цена зависит от года выпуска и состояния деталей. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-rp4-rp5-rp7-god-do-66-pasport-lyuboj" available="true">
+        <name>Реле РП4; РП5; РП7, год: до 66. Паспорт: любой</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>291.08</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721553_1920_q70.jpg</picture>
+        <description>Реле РП4; РП5; РП7 (год: до 66. Паспорт: любой) — принимаем: 291,08 ₽ за шт. Каждый этап приёма показываем и объясняем. Выплату получаете сразу. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="rele-rp4-rp5-rp7-god-do-02-68-pasport-lyuboj" available="true">
+        <name>Реле РП4; РП5; РП7, год: до 02.68. Паспорт: любой</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>290.70</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721553_1920_q70.jpg</picture>
+        <description>Покупаем реле РП4; РП5; РП7 (год: до 02.68. Паспорт: любой): 290,70 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Взвешиваем на поверенных весах и проводим анализ при вас. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="rps-345715-do-72-goda" available="true">
+        <name>Реле РПС 3,4,5,7,15, до 72 года</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>246.20</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721555_1920_q70.jpg</picture>
+        <description>Принимаем реле РПС 3,4,5,7,15 (до 72 года). Цена сегодня: 246,20 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="rps-345715-do-90-goda" available="true">
+        <name>Реле РПС 3,4,5,7,15, до 90 года</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>338.59</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721555_1920_q70.jpg</picture>
+        <description>Принимаем реле РПС 3,4,5,7,15 (до 90 года). Цена сегодня: 338,59 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="rele-rps11-god-do-68-pasport-lyuboj" available="true">
+        <name>Реле РПС11, год: до 68. Паспорт: любой</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>369.52</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721557_1920_q70.jpg</picture>
+        <description>Реле РПС11 (год: до 68. Паспорт: любой). Покупаем дорого: 369,52 ₽ за шт. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="rele-rps20-god-do-12-66-pasport-lyuboj" available="true">
+        <name>Реле РПС20, год: до 12.66. Паспорт: любой</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>293.13</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/43633113_1920_q70.jpg</picture>
+        <description>Реле РПС20 (год: до 12.66. Паспорт: любой) — принимаем: 293,13 ₽ за шт. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="rele-rps20-god-lyuboj-pasport-756-760-763" available="true">
+        <name>Реле РПС20, год: любой. Паспорт: 756, 760-763</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>698.24</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/43633113_1920_q70.jpg</picture>
+        <description>Скупка: реле РПС20 (год: любой. Паспорт: 756, 760-763). Цена: 698,24 ₽ за шт. Взвешиваем на поверенных весах и проводим анализ при вас. Итоговая цена зависит от года выпуска и состояния деталей. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="rele-rps32-god-do-91-pasport-209-216" available="true">
+        <name>Реле РПС32, год: до 91. Паспорт: 209-216</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1036.84</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721564_1920_q70.jpg</picture>
+        <description>Реле РПС32 (год: до 91. Паспорт: 209-216) — принимаем: 1 036,84 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Итоговая цена зависит от года выпуска и состояния деталей. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="rele-rps32-god-do-92-pasport-201-208" available="true">
+        <name>Реле РПС32, год: до 92. Паспорт: 201-208</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>292.17</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721564_1920_q70.jpg</picture>
+        <description>Принимаем реле РПС32 (год: до 92. Паспорт: 201-208). Цена сегодня: 292,17 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="rele-rps34-god-do-91-pasport-231-232-233" available="true">
+        <name>Реле РПС34, год: до 91. Паспорт: 231, 232, 233</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>667.11</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721566_1920_q70.jpg</picture>
+        <description>Реле РПС34 (год: до 91. Паспорт: 231, 232, 233) — принимаем: 667,11 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="rele-rps34-god-do-12-79-pasport-234-235-236" available="true">
+        <name>Реле РПС34, год: до 12.79. Паспорт: 234, 235, 236</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>418.25</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721566_1920_q70.jpg</picture>
+        <description>Сдать реле РПС34 (год: до 12.79. Паспорт: 234, 235, 236) в Сибирь Голд: 418,25 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="rele-rps36-god-do-91-pasport-251-252-253" available="true">
+        <name>Реле РПС36, год: до 91. Паспорт: 251, 252, 253</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1098.50</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721567_1920_q70.jpg</picture>
+        <description>Реле РПС36 (год: до 91. Паспорт: 251, 252, 253). Покупаем дорого: 1 098,50 ₽ за шт. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="rele-rps36-god-do-12-79-pasport-254-255-256-264" available="true">
+        <name>Реле РПС36, год: до 12.79. Паспорт: 254, 255, 256, 264</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1644.86</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721567_1920_q70.jpg</picture>
+        <description>Скупка: реле РПС36 (год: до 12.79. Паспорт: 254, 255, 256, 264). Цена: 1 644,86 ₽ за шт. Каждый этап приёма показываем и объясняем. Работаем напрямую с аффинажным заводом, без посредников. Итоговая цена зависит от года выпуска и состояния деталей.</description>
+      </offer>
+      <offer id="rele-rpv-2-7-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле РПВ 2/7, год: любой. Паспорт: любой</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>90.36</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721569_1920_q70.jpg</picture>
+        <description>Покупаем реле РПВ 2/7 (год: любой. Паспорт: любой): 90,36 ₽ за шт. Выплату получаете сразу. Каждый этап приёма показываем и объясняем. Работаем напрямую с аффинажным заводом, без посредников.</description>
+      </offer>
+      <offer id="rele-dp12-god-do-90-pasport-902-903-906" available="true">
+        <name>Реле ДП12, год: до 90. Паспорт: 902, 903, 906</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>4812.78</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721570_1920_q70.jpg</picture>
+        <description>Сдать реле ДП12 (год: до 90. Паспорт: 902, 903, 906) в Сибирь Голд: 4 812,78 ₽ за шт. Принимаем новые и б/у детали, отсортированные или миксом. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="rele-dp12-god-lyuboj-pasport-lyuboj" available="true">
+        <name>Реле ДП12, год: любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.88</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721570_1920_q70.jpg</picture>
+        <description>Принимаем реле ДП12 (год: любой. Паспорт: любой). Цена сегодня: 1 212,88 ₽ за кг. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="trm-rdo-god-lyuboj-028-525-003-p-579" available="true">
+        <name>Реле ТРМ РДО, год любой 028, 525, 003, П-579</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>286.53</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721571_1920_q70.jpg</picture>
+        <description>Сдать реле ТРМ РДО (год любой 028, 525, 003, П-579) в Сибирь Голд: 286,53 ₽ за шт. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Работаем напрямую с аффинажным заводом, без посредников. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="rkm-1-god-lyuboj-pasport-lyuboj-god-lyuboj" available="true">
+        <name>Реле РКМ-1, год любой. Паспорт: любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.91</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721572_1920_q70.jpg</picture>
+        <description>Скупка: реле РКМ-1 (год любой. Паспорт: любой). Цена: 1 212,91 ₽ за кг. Принимаем со всего Дальнего Востока, в том числе через СДЭК. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="rkpm-s-nadpisyu-platiny" available="true">
+        <name>Реле РКПМ с надписью «Платины…»</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1365.65</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/36262260_1920_q70.jpg</picture>
+        <description>Покупаем реле РКПМ с надписью «Платины…»: 1 365,65 ₽ за шт. Работаем напрямую с аффинажным заводом, без посредников. Выплату получаете сразу. Цены обновляются ежедневно по биржевым котировкам и курсу валют.</description>
+      </offer>
+      <offer id="rele-rpa11-rpa12" available="true">
+        <name>Реле РПА11 РПА12</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>55.66</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/43680741_1920_q70.jpg</picture>
+        <description>Реле РПА11 РПА12 — принимаем: 55,66 ₽ за шт. Выплату получаете сразу. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Принимаем новые и б/у детали, отсортированные или миксом.</description>
+      </offer>
+      <offer id="ren-33-tolko-so-shemoj" available="true">
+        <name>Реле РЭН 33, только со схемой</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>190.66</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721577_1920_q70.jpg</picture>
+        <description>Скупка: реле РЭН 33 (только со схемой). Цена: 190,66 ₽ за шт. Итоговая цена зависит от года выпуска и состояния деталей. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных.</description>
+      </offer>
+      <offer id="r-154-pot-god-lyuboj" available="true">
+        <name>Реле R 154 POT, год любой (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.93</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721609_1920_q70.jpg</picture>
+        <description>Скупка: реле R 154 POT (год любой). Цена: 1 212,93 ₽ за кг. Каждый этап приёма показываем и объясняем. Взвешиваем на поверенных весах и проводим анализ при вас. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+      <offer id="lyubye-rele-otechestvennogo-proizvodstva-s-soderzhaniem-serebra" available="true">
+        <name>Любые реле отечественного производства с содeржанием серебра (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>1212.81</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721616_1920_q70.jpg</picture>
+        <description>Любые реле отечественного производства с содeржанием серебра — принимаем: 1 212,81 ₽ за кг. Работаем напрямую с аффинажным заводом, без посредников. Принимаем новые и б/у детали, отсортированные или миксом. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="uvpm-1-ustrojstvo-programmno-vremennoe-mikroelektronnoe" available="true">
+        <name>Реле УВПМ-1 устройство программно-временное микроэлектронное</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>237.21</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721623_1920_q70.jpg</picture>
+        <description>Реле УВПМ-1 устройство программно-временное микроэлектронное. Покупаем дорого: 237,21 ₽ за шт. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="emrv-27b-elektromashinnoe-motornoe-rele-vremeni" available="true">
+        <name>ЭМРВ-27Б Электромашинное (моторное) реле времени</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/rele/</url>
+        <price>343.52</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sibirgold.ru/img/34721625_1920_q70.jpg</picture>
+        <description>Принимаем ЭМРВ-27Б Электромашинное (моторное) реле времени. Цена сегодня: 343,52 ₽ за шт. Выплату получаете сразу. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Каждый этап приёма показываем и объясняем.</description>
+      </offer>
+      <offer id="serebro-99-chashka-iz-kondensatora-k52-2" available="true">
+        <name>Серебро 99%, чашка из конденсатора К52-2 (за 1 г)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/serebro_technicheskoe/</url>
+        <price>95.24</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sibirgold.ru/img/34721652_1920_q70.jpg</picture>
+        <description>Покупаем серебро 99% (чашка из конденсатора К52-2): 95,24 ₽ за г. Выплату получаете сразу. Каждый этап приёма показываем и объясняем. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="serebro-97-kontakty-rele" available="true">
+        <name>Серебро 97%, контакты реле (за 1 г)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/serebro_technicheskoe/</url>
+        <price>92.19</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sibirgold.ru/img/34721654_1920_q70.webp</picture>
+        <description>Сдать серебро 97% (контакты реле) в Сибирь Голд: 92,19 ₽ за г. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="serebro-80-nemagnitnoe" available="true">
+        <name>Серебро 80%, немагнитное (за 1 г)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/serebro_technicheskoe/</url>
+        <price>76.39</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sibirgold.ru/img/34721671_1920_q70.jpg</picture>
+        <description>Покупаем серебро 80% (немагнитное): 76,39 ₽ за г. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Работаем напрямую с аффинажным заводом, без посредников. Взвешиваем на поверенных весах и проводим анализ при вас.</description>
+      </offer>
+      <offer id="serebro-60-magnitnoe" available="true">
+        <name>Серебро 60%, магнитное (за 1 г)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/serebro_technicheskoe/</url>
+        <price>57.82</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sibirgold.ru/img/34721672_1920_q70.jpg</picture>
+        <description>Принимаем серебро 60% (магнитное). Цена сегодня: 57,82 ₽ за г. Работаем напрямую с аффинажным заводом, без посредников. Цены обновляются ежедневно по биржевым котировкам и курсу валют. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену.</description>
+      </offer>
+      <offer id="serebro-25-na-medi" available="true">
+        <name>Серебро 25%, на меди (за 1 г)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/serebro_technicheskoe/</url>
+        <price>25.36</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sibirgold.ru/img/34721674_1920_q70.jpg</picture>
+        <description>Покупаем серебро 25% (на меди): 25,36 ₽ за г. Выплату получаете сразу. Взвешиваем на поверенных весах и проводим анализ при вас. Принимаем со всего Дальнего Востока, в том числе через СДЭК.</description>
+      </offer>
+      <offer id="serebro-kontakty-na-podlozhke" available="true">
+        <name>Серебро, контакты на подложке (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/serebro_technicheskoe/</url>
+        <price>6392.41</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sibirgold.ru/img/34721691_1920_q70.jpg</picture>
+        <description>Покупаем серебро (контакты на подложке): 6 392,41 ₽ за кг. Пункт приёма в Хабаровске: ул. Ухтомского, 57, ежедневно с 10:00 до 19:00, без выходных. Работаем напрямую с аффинажным заводом, без посредников. Выплату получаете сразу.</description>
+      </offer>
+      <offer id="serebro-ligatura-s-razemov" available="true">
+        <name>Серебро, лигатура с разъемов (за 1 кг)</name>
+        <vendor>Сибирь Голд</vendor>
+        <url>https://sibirgold.ru/serebro_technicheskoe/</url>
+        <price>1742.90</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sibirgold.ru/img/34721701_1920_q70.jpg</picture>
+        <description>Покупаем серебро (лигатура с разъемов): 1 742,90 ₽ за кг. Пришлите фото в WhatsApp, Telegram или MAX — оценим и назовём цену. Работаем напрямую с аффинажным заводом, без посредников. Специалисты бесплатно проконсультируют по телефону +7 (962) 055-67-37.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
