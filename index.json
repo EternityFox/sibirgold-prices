@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T12:26:57+10:00",
+  "updated": "2026-12-22T16:05:21+10:00",
   "categories": [
     {
       "category": "akkumulyatornye-batarei",
@@ -131,8 +131,8 @@
     {
       "category": "platy",
       "file": "platy.json",
-      "updated": "2026-12-22T12:26:57+10:00",
-      "count": 28
+      "updated": "2026-12-22T16:05:21+10:00",
+      "count": 16
     },
     {
       "category": "priborybloki",
